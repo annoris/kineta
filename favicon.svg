@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KINETA Favicon">
+  <rect width="64" height="64" rx="14" fill="#111111"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="#00994D"/>
+  <rect x="7" y="7" width="50" height="50" rx="8.5" fill="none" stroke="#D8FF00" stroke-width="2"/>
+  <path d="M18 16 H27 V29 L38 16 H48 L35 31.5 L49 48 H38.5 L27 34 V48 H18 Z" fill="#D8FF00" stroke="#111111" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

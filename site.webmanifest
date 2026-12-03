@@ -1,0 +1,28 @@
+{
+  "name": "KINETA — Craft Botanical Energy & 60fps Editorial Showcase",
+  "short_name": "KINETA",
+  "description": "Small-batch botanical sparkling energy drinks. Locked-60fps GSAP + Lenis editorial web showcase with native Solana Pay Web3 checkout.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#00994D",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
