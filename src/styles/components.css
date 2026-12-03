@@ -1325,7 +1325,7 @@
 
 .solana-modal_qr-box {
   position: relative;
-  padding: 1em;
+  padding: 0.45em;
   background-color: var(--color-white);
   border: 1px solid rgba(216, 255, 0, 0.55);
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.08);
@@ -1359,8 +1359,8 @@
 
 .solana-modal_qr-viewport {
   position: relative;
-  width: 14.5em;
-  height: 14.5em;
+  width: 16em;
+  height: 16em;
   overflow: hidden;
   background-color: var(--color-white);
   display: flex;
@@ -1517,8 +1517,8 @@
   }
 
   .solana-modal_qr-viewport {
-    width: 12em;
-    height: 12em;
+    width: 13.5em;
+    height: 13.5em;
   }
 
   .solana-modal_body {
