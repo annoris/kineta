@@ -1273,75 +1273,155 @@
 }
 
 .solana-modal_panel {
-  width: min(58em, 100%);
+  width: min(60em, 100%);
   border: 1px solid var(--color-ink);
+  box-shadow: 0 32px 90px rgba(0, 0, 0, 0.45);
 }
 
 .solana-modal_grid {
   display: grid;
-  grid-template-columns: 0.88fr 1.25fr;
+  grid-template-columns: 0.92fr 1.25fr;
 }
 
 .solana-modal_qr-col {
-  background-color: var(--color-bg-dark);
+  position: relative;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(216, 255, 0, 0.12), transparent 58%),
+    radial-gradient(circle at 50% 100%, rgba(0, 153, 77, 0.18), transparent 55%),
+    var(--color-bg-dark);
   color: var(--color-white);
-  padding: 2.5em 2em;
+  padding: 2.75em 2.25em;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  gap: 1.15em;
+  gap: 1.35em;
+  border-right: 1px solid var(--color-ink);
 }
 
 .solana-modal_network-badge {
-  padding: 0.35em 0.75em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  padding: 0.42em 0.9em;
   background-color: var(--color-lime);
   color: var(--color-ink);
   font-family: var(--font-display);
-  font-size: 0.85em;
+  font-size: 0.82em;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.06em;
   font-variation-settings: 'wght' 700, 'wdth' 75, 'opsz' 30;
 }
 
+.solana-modal_live-dot {
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(0, 153, 77, 0.25);
+  flex-shrink: 0;
+}
+
 .solana-modal_qr-box {
-  padding: 0.85em;
-  background-color: var(--color-bg-light);
-  border: 2px solid var(--color-lime);
+  position: relative;
+  padding: 1em;
+  background-color: var(--color-white);
+  border: 1px solid rgba(216, 255, 0, 0.55);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.08);
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 
+.solana-modal_qr-box::before,
+.solana-modal_qr-box::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: var(--color-lime);
+  border-style: solid;
+  pointer-events: none;
+}
+
+.solana-modal_qr-box::before {
+  top: -5px;
+  left: -5px;
+  border-width: 2px 0 0 2px;
+}
+
+.solana-modal_qr-box::after {
+  right: -5px;
+  bottom: -5px;
+  border-width: 0 2px 2px 0;
+}
+
+.solana-modal_qr-viewport {
+  position: relative;
+  width: 14.5em;
+  height: 14.5em;
+  overflow: hidden;
+  background-color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .solana-modal_qr-img {
-  width: 12.5em;
-  height: 12.5em;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
   display: block;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+.solana-modal_wallets {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45em;
+}
+
+.solana-modal_wallets span {
+  padding: 0.28em 0.65em;
+  border: 1px solid var(--color-hairline-dark);
+  background-color: rgba(255, 255, 255, 0.04);
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-size: 0.76em;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-variation-settings: 'wght' 600, 'wdth' 80, 'opsz' 30;
 }
 
 .solana-modal_qr-caption {
-  font-size: 0.86em;
-  line-height: 1.4;
+  font-size: 0.84em;
+  line-height: 1.45;
   color: var(--color-ink-on-dark-muted);
-  max-width: 18em;
+  max-width: 20em;
 }
 
 .solana-modal_body {
-  padding: 2.5em;
+  padding: 2.75em 2.75em 2.5em;
   display: flex;
   flex-direction: column;
   justify-content: center;
   gap: 1.25em;
 }
 
+.solana-modal_body .kineta-modal_title {
+  font-size: clamp(2.6em, 3.6vw, 3.5em);
+  line-height: 0.88;
+}
+
 .solana-wallet-box {
   background-color: var(--color-white);
   border: 1px solid var(--color-ink);
-  padding: 1em 1.15em;
+  padding: 1.15em 1.25em;
   display: flex;
   flex-direction: column;
-  gap: 0.65em;
+  gap: 0.75em;
 }
 
 .solana-wallet-box_header {
@@ -1352,13 +1432,13 @@
 }
 
 .solana-wallet-box_tag {
-  padding: 0.18em 0.55em;
+  padding: 0.22em 0.6em;
   background-color: var(--color-accent);
   color: var(--color-white);
   font-family: var(--font-display);
   font-size: 0.76em;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.06em;
   font-variation-settings: 'wght' 700, 'wdth' 75, 'opsz' 30;
 }
 
@@ -1372,11 +1452,12 @@
 .solana-wallet-box_code {
   flex: 1;
   min-width: 14em;
-  padding: 0.7em 0.85em;
+  padding: 0.75em 0.9em;
   background-color: var(--color-bg-light);
   border: 1px solid var(--color-hairline-light);
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.85em;
+  font-size: 0.84em;
+  line-height: 1.4;
   color: var(--color-ink);
   word-break: break-all;
   display: flex;
@@ -1385,17 +1466,18 @@
 }
 
 .solana-copy-btn {
-  padding: 0 1.25em;
-  min-height: 2.85em;
+  padding: 0 1.35em;
+  min-height: 2.95em;
   background-color: var(--color-ink);
   color: var(--color-white);
   border-radius: var(--radius-none);
   font-family: var(--font-display);
   font-size: 0.9em;
   text-transform: uppercase;
+  letter-spacing: 0.04em;
   font-variation-settings: 'wght' 700, 'wdth' 75, 'opsz' 30;
   cursor: pointer;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease-spring);
   white-space: nowrap;
 }
 
@@ -1407,17 +1489,18 @@
 
 .solana-modal_actions {
   display: flex;
-  align-items: center;
+  align-items: stretch;
   gap: 0.85em;
   flex-wrap: wrap;
-  margin-top: 0.25em;
+  margin-top: 0.35em;
 }
 
 .solana-explorer-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0 1.25em;
+  padding: 0 1.35em;
+  min-height: 3.1em;
   text-decoration: none;
   flex: 0 0 auto;
 }
@@ -1428,7 +1511,14 @@
   }
 
   .solana-modal_qr-col {
-    padding: 1.75em 1.25em;
+    padding: 2em 1.25em;
+    border-right: 0;
+    border-bottom: 1px solid var(--color-ink);
+  }
+
+  .solana-modal_qr-viewport {
+    width: 12em;
+    height: 12em;
   }
 
   .solana-modal_body {

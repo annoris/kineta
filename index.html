@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="./src/styles/tokens.css">
   <link rel="stylesheet" href="./src/styles/base.css">
   <link rel="stylesheet" href="./src/styles/layout.css">
-  <link rel="stylesheet" href="./src/styles/components.css">
+  <link rel="stylesheet" href="./src/styles/components.css?v=3">
   <link rel="stylesheet" href="./src/styles/sections.css">
   <link rel="stylesheet" href="./src/styles/animations.css">
 
@@ -1012,19 +1012,27 @@
       <button type="button" class="kineta-modal_close" data-solana-close aria-label="Close Solana payment modal">&times;</button>
       <div class="solana-modal_grid">
         <div class="solana-modal_qr-col">
-          <span class="solana-modal_network-badge">SOLANA MAINNET &middot; SOL / USDC</span>
+          <span class="solana-modal_network-badge">
+            <span class="solana-modal_live-dot" aria-hidden="true"></span>
+            SOLANA MAINNET &middot; SOL / USDC
+          </span>
           <div class="solana-modal_qr-box">
-            <img
-              class="solana-modal_qr-img"
-              src="src/assets/images/solana-pay-qr.png"
-              alt="Official Receive SOL QR Code for wallet 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm"
-              width="240"
-              height="240"
-              loading="lazy"
-              decoding="async"
-            >
+            <div class="solana-modal_qr-viewport">
+              <img
+                class="solana-modal_qr-img"
+                src="src/assets/images/solana-pay-qr.png"
+                alt="Official Solana Pay QR Code for wallet 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
           </div>
-          <p class="solana-modal_qr-caption">Scan with Phantom, Solflare, Backpack, or any Solana Pay wallet</p>
+          <div class="solana-modal_wallets" aria-label="Compatible Solana wallets">
+            <span>Phantom</span>
+            <span>Solflare</span>
+            <span>Backpack</span>
+          </div>
+          <p class="solana-modal_qr-caption">Scan directly from any Solana Pay mobile wallet for instant settlement.</p>
         </div>
 
         <div class="solana-modal_body">
