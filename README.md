@@ -37,6 +37,16 @@
 
 ---
 
+## Live Motion Preview
+
+<p align="center">
+  <a href="https://annoris.github.io/kineta/">
+    <img src="docs/images/kineta-demo.gif" alt="KINETA — 60 FPS GSAP + Lenis + Solana Pay Interactive Showcase" width="100%" />
+  </a>
+</p>
+
+---
+
 > [!IMPORTANT]
 > ### ⭐ Why Star KINETA Right Now?
 > **KINETA** is a production-ready **Awwwards-grade creative engineering showcase** — zero Webpack/Vite bloat, zero `node_modules` lock-in, locked **60fps** GSAP + Lenis choreography, and native **Solana Pay (`SOL` / `USDC`)** checkout out of the box.
