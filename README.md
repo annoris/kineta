@@ -1,7 +1,6 @@
 <div align="center">
 
-<a href="https://annoris.github.io/kineta">
-  <img src="./docs/images/00-github-social-preview-banner.png" alt="KINETA — 60FPS GSAP + LENIS + SOLANA PAY WEB3 SHOWCASE" width="100%" />
+<a href="https://annorisfdez.github.io/kineta">
 </a>
 
 <br />
@@ -11,35 +10,10 @@
 
 # KINETA — Craft Botanical Sparkling Energy
 
-### **A Locked-60fps Editorial Web Showcase, Kinetic Typography Engine & Web3 Solana Pay Experience Built with Zero Build-Step Overhead**
-
-[![Live Demo: GitHub Pages](https://img.shields.io/badge/LIVE_DEMO-annoris.github.io%2Fkineta-D8FF00?style=for-the-badge&logo=github&logoColor=111111&labelColor=111111)](https://annoris.github.io/kineta)
-[![GitHub Stars](https://img.shields.io/github/stars/annoris/kineta?style=for-the-badge&logo=github&color=00994D&labelColor=111111)](https://github.com/annoris/kineta/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/annoris/kineta?style=for-the-badge&logo=github&color=FF3B1F&labelColor=111111)](https://github.com/annoris/kineta/fork)
-[![License: Proprietary / All Rights Reserved](https://img.shields.io/badge/License-Proprietary_%2F_All_Rights_Reserved-111111.svg?style=for-the-badge)](./LICENSE)
-[![Architecture: Zero Build](https://img.shields.io/badge/Zero_Build-Native_ES_Modules-D8FF00?style=for-the-badge&labelColor=111111)](./docs/ARCHITECTURE.md)
-[![Motion: GSAP + Lenis 60fps](https://img.shields.io/badge/Motion-GSAP_3.12_%2B_Lenis-FF3B1F?style=for-the-badge&labelColor=111111)](#4-pinned-3d-perspective-editions-stack-ediciones--dark-theme)
-
-<br />
-
-[![Share on X](https://img.shields.io/badge/Share_on_X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=Just%20discovered%20KINETA%20%E2%80%94%20an%20insane%20locked-60fps%20editorial%20web%20showcase%20built%20with%20zero%20build-step%20overhead%2C%20variable%20font%20proximity%20physics%2C%20GSAP%20ScrollTrigger%203D%20stacks%20%26%20native%20Solana%20Pay!%20%E2%9A%A1%F0%9F%8D%8B%20https%3A%2F%2Fgithub.com%2Fannoris%2Fkineta)
-[![Discuss on Hacker News](https://img.shields.io/badge/Hacker_News-Show_HN-FF6600?style=flat-square&logo=ycombinator&logoColor=white)](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fannoris%2Fkineta&t=Show%20HN%3A%20Kineta%20%E2%80%93%20Locked-60fps%20GSAP%20%2B%20Lenis%20editorial%20web%20showcase%20with%20zero%20build%20step%20%26%20Solana%20Pay)
-[![Share on Reddit](https://img.shields.io/badge/Reddit-r%2Fwebdev_%26_r%2Fsolana-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fannoris%2Fkineta&title=KINETA%20%E2%80%94%20Locked-60fps%20GSAP%20%2B%20Lenis%20editorial%20web%20showcase%20built%20with%20zero%20build-step%20overhead%20%26%20Solana%20Pay)
-[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-D8FF00?style=flat-square&labelColor=111111)](https://github.com/annoris/kineta/releases/tag/v1.0.0)
-
-<br />
-
-[**🚀 Launch Live Demo**](https://annoris.github.io/kineta) · [**📸 Visual Walkthrough**](#-complete-visual-walkthrough--live-section-gallery) · [**🏛️ 60fps Architecture**](#️-system-architecture--mermaid-diagrams) · [**🎨 Studio Asset Gallery**](#-complete-studio-photography--svg-sticker-library) · [**⚡ Quick Start**](#-quick-start--zero-build-deployment) · [**💎 Solana Pay & Sponsorship**](#-support--web3-sponsorship-solana--sol--usdc) · [**📈 Star History**](#-star-history--community-showcase)
-
-</div>
-
----
-
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/kineta/">
-    <img src="docs/images/kineta-demo.gif" alt="KINETA — 60 FPS GSAP + Lenis + Solana Pay Interactive Showcase" width="100%" />
+  <a href="https://annorisfdez.github.io/kineta/">
   </a>
 </p>
 
@@ -47,18 +21,14 @@
 
 > [!IMPORTANT]
 > ### ⭐ Why Star KINETA Right Now?
-> **KINETA** is a production-ready **Awwwards-grade creative engineering showcase** — zero Webpack/Vite bloat, zero `node_modules` lock-in, locked **60fps** GSAP + Lenis choreography, and native **Solana Pay (`SOL` / `USDC`)** checkout out of the box.
 >
-> - ⭐ **[Star this repository](https://github.com/annoris/kineta/stargazers)** to bookmark the 13-stage GSAP + Lenis + Variable Font Proximity showcase and architectural documentation.
-> - 🚀 **[Explore the Live 60fps Showcase](https://annoris.github.io/kineta)** directly in your browser to experience every motion system, 3D stack, and overlay.
-> - 👀 **[Watch Releases & Join the Roadmap Thread](https://github.com/annoris/kineta/issues/1)** to follow upcoming WebGL shaders, custom audio-reactive motion hooks, and Solana Pay receipt features.
-> - 💎 **[Sponsor via Solana (``)](./FUNDING.md)** to support ongoing 60fps creative engineering R&D!
+> - ⭐ **[Star this repository](https://github.com/annorisfdez/kineta/stargazers)** to bookmark the 13-stage GSAP + Lenis + Variable Font Proximity showcase and architectural documentation.
+> - 🚀 **[Explore the Live 60fps Showcase](https://annorisfdez.github.io/kineta)** directly in your browser to experience every motion system, 3D stack, and overlay.
 
 ---
 
 ![KINETA Hero Editorial Showcase](./docs/images/01-hero-editorial.png)
 
-> **"What happens when you strip away 400MB of `node_modules`, Webpack/Vite bundlers, and sluggish CSS blurs — and engineer an Awwwards-grade editorial experience directly on native ES Modules, GPU-composited transforms, variable font proximity math, and instant Solana Pay?"**
 >
 > **Answer: KINETA.** Locked **60fps** from the very first frame, **0ms preloader block**, crisp **`0px` brutalist geometry**, and **Proprietary / All Rights Reserved** architecture.
 
@@ -76,7 +46,7 @@ Modern creative agency and DTC beverage websites often suffer from two extremes:
    - **No `getBoundingClientRect()` inside `pointermove` or `requestAnimationFrame` loops** — bounding boxes are cached once on `pointerenter`.
    - **Quantized Variable Font Proximity Hover** (`--wght` steps of `30` scoped exclusively to the hovered heading) with zero `will-change` layer explosion.
 3. **Single-Ticker Lenis + GSAP ScrollTrigger Synchronization**: Virtual scroll delta clamping (`[-100, 100]`) driven by a single `gsap.ticker` loop with `lagSmoothing(0)`.
-4. **Native Web3 Commerce & Open-Source Sponsorship via Solana Pay**: Built-in interactive **Solana Pay (`SOL` / `USDC`)** checkout modal with an instant SVG QR code, `solana:` URI deep-linking for Phantom/Solflare/Backpack, and one-click clipboard copy for wallet **``**.
+4. **Native Web3 Commerce & Open-Source Sponsorship**: Built-in interactive ** (`SOL` / `USDC`)** checkout modal with an instant SVG QR code, `:` URI deep-linking for Phantom/Solflare/Backpack, and one-click clipboard copy for wallet **``**.
 
 ---
 
@@ -91,13 +61,11 @@ Modern creative agency and DTC beverage websites often suffer from two extremes:
   - [5. Permanent Lineup — "What We Craft" Tilted Trio (`#sabores`)](#5-permanent-lineup--what-we-craft-tilted-trio-sabores)
   - [6. Asymmetric 4-Column Team Parallax & Momentum Stickers (`#equipo`)](#6-asymmetric-4-column-team-parallax--momentum-stickers-equipo)
   - [7. Kinetic Footer & 85px Pointer Image Trail (`#contacto`)](#7-kinetic-footer--85px-pointer-image-trail-contacto)
-  - [8. Interactive Overlays: Edition Modal, Pack Builder Drawer, Solana Pay & Cookie Card](#8-interactive-overlays-edition-modal-pack-builder-drawer-solana-pay--cookie-card)
   - [9. Responsive Mobile Architecture & Full-Screen Drawer (`< 992px`)](#9-responsive-mobile-architecture--full-screen-drawer--992px)
 - [🎨 Complete Studio Photography & SVG Sticker Library](#-complete-studio-photography--svg-sticker-library)
 - [🏛️ System Architecture & Mermaid Diagrams](#️-system-architecture--mermaid-diagrams)
 - [🎨 Signature Editorial Palette & Fluid Typography System](#-signature-editorial-palette--fluid-typography-system)
 - [🚀 Quick Start & Zero-Build Deployment](#-quick-start--zero-build-deployment)
-- [💎 Support & Web3 Sponsorship (Solana — SOL / USDC)](#-support--web3-sponsorship-solana--sol--usdc)
 - [📣 Viral Launch Kit (X, Hacker News, Reddit, Product Hunt)](#-viral-launch-kit-x-hacker-news-reddit-product-hunt)
 - [📈 Star History & Community Showcase](#-star-history--community-showcase)
 - [📜 Governance & Proprietary License](#-governance--proprietary-license)
@@ -121,7 +89,6 @@ Every view, scroll state, interactive physics layer, and overlay of the **KINETA
   - The accent word **`MOTION`** renders in upright editorial serif **`Instrument Serif`** (`.heading-alt`).
 - **Proximity Font-Weight Physics (`[data-font-weight-hover]`)**: Moving the pointer across the giant `12em` headline computes the Euclidean distance (`Math.hypot(dx, dy)`) from the cursor to each character's cached center point within a dynamic radius (`180px–340px`), smoothly modulating `--wght` between `700` and `210` in quantized steps of `30`.
 - **0% JS CPU Stockists Marquee (`.hero_clients`)**: The bottom partner strip (*GREENHOUSE, MONDO, RITMO, SOL ATELIER, NORTH SIDE, MIST, NOMA CAFÉ, BICYCLE CLUB*) clones its collection once at startup (`[data-marquee-duplicate="2"]`) and runs entirely on a GPU-composited CSS `@keyframes marqueeScroll` loop (`translate3d(-50%, 0, 0)`), pausing cleanly on hover.
-- **Fixed Adaptive Header (`.nav`)**: Features the inline `currentColor` script wordmark (`logo-kineta.svg`), centered crisp white navigation bar (`ABOUT`, `EDITIONS`, `FLAVORS`, `SOLANA PAY`) with hand-drawn persistent SVG underlines (`[data-draw-line-persist]`), and the `.button-093` contact CTA with 4 orbital spring dots and a `75deg` rotational text swap.
 
 ---
 
@@ -218,30 +185,6 @@ Every view, scroll state, interactive physics layer, and overlay of the **KINETA
   - Every **`85px`** of pointer movement (capped at `MAX_ACTIVE_NODES = 14` concurrent DOM elements), `initFooterImageTrail()` spawns a framed studio photograph (`.created-img`) with a random editorial tilt (`-10deg` to `+10deg`).
   - Each spawned photo pops into view (`scale: 0.65 → 1`, `back.out(1.7)`, `0.34s`), lingers for `0.45s`, and cascades downward while fading out (`y: 26`, `scale: 0.82`, `opacity: 0`, `0.55s`) before removing itself from the DOM.
 - **Lazy Cache Warming (`initCanvasArt()`)**: The 6 trail photographs are lazily pre-warmed into the browser's decoded image cache on the first `pointerenter` event over `[data-image-trail]`, ensuring zero network lag during rapid mouse sweeps.
-- **3-Column Studio Directory & Smooth Scroll-to-Top**: Features navigation anchors, Amsterdam & Berlin lab coordinates (*Keizersgracht 214, Amsterdam* & *Torstraße 94, Berlin*), social links, direct **Solana Pay** trigger, and a spring-animated `.scroll-top-btn`.
-
----
-
-### 8. Interactive Overlays: Edition Modal, Pack Builder Drawer, Solana Pay & Cookie Card
-
-| Edition Detail Modal (`#edition-modal`) | Order Pack Builder Drawer (`#order-drawer`) |
-| :---: | :---: |
-| ![10 — Edition Detail Modal](./docs/images/10-edition-detail-modal.png) | ![11 — Order Pack Builder Drawer](./docs/images/11-order-pack-drawer.png) |
-| **Solana Pay Web3 Modal (`#solana-modal`)** | **Crisp Brutalist Cookie Card (`#cookie-consent`)** |
-| ![15 — Solana Pay Web3 Modal](./docs/images/15-solana-pay-web3-modal.png) | ![12 — Cookie Preferences Card](./docs/images/12-cookie-preferences-card.png) |
-
-#### Technical & Functional Breakdown
-1. **Edition Detail Modal (`#edition-modal`)**:
-   - Dynamically populates studio photography, batch metadata (`DROP 01 · 1,200 CANS`, `DROP 02 · 2,500 CANS`, `DROP 03 · 1,800 CANS`), spec pills (`95mg Natural Caffeine`, `L-Theanine`, `Bright Citrus`, `18 kcal`), tasting notes, and animated percentage meters (*Clean Energy 95%*, *Citrus Bite 92%*, *Botanical Depth 84%*).
-   - Clicking **`ADD TO MY PACK →`** seamlessly closes the modal and opens the **Order Pack Builder Drawer** pre-configured with that edition's flavor profile.
-2. **Order Pack Builder Drawer (`#order-drawer`)**:
-   - Real-time state machine supporting **6-PACK (`€19.50`)** and **12-PACK (`€36.00`)** configurations.
-   - Interactive `+` / `−` flavor steppers for *Volt Yuzu*, *Berry Pulse*, and *Solar Mango* with live progress bar (`6 / 6 cans selected`), form validation, generated reservation receipt (`#KN-XXXXX`), and an integrated **Instant Solana Pay (`SOL` / `USDC`)** checkout trigger.
-3. **Solana Pay & Open-Source Sponsorship Modal (`#solana-modal`)**:
-   - Accessible from the top navigation bar (`SOLANA PAY`), the Pack Builder checkout drawer, and the footer.
-   - Displays a crisp high-contrast **SVG QR Code** encoded with ``, one-click clipboard copy with visual `COPIED ✓` confirmation, direct `solana:` wallet deep-link button (`OPEN IN SOLANA WALLET`), and a live verification link to **Solscan**.
-4. **Crisp Brutalist Cookie Consent Card (`#cookie-consent`)**:
-   - Zero-blur, `1px solid #111111` card persisted in `localStorage` (`kineta_cookie_consent_v1`) with granular toggles for *Essential*, *Flavor & performance analytics*, and *Limited drop alerts*. Can be re-opened anytime via footer legal links (`[data-open-cookie-settings]`).
 
 ---
 
@@ -313,7 +256,7 @@ flowchart TD
 
     subgraph Controllers["Interactive & Motion Engines"]
         ANIM["src/scripts/animations.js<br/>13-Stage 60fps GSAP + ScrollTrigger + Lenis Engine"]
-        INTER["src/scripts/interactive.js<br/>Modals, Pack Builder State Machine, Solana Pay & Cookie Storage"]
+ INTER["src/scripts/interactive.js<br/>Modals, Pack Builder State Machine & Cookie Storage"]
         CANVAS["src/scripts/canvas-art.js<br/>Lazy Image Cache Warmer for 85px Pointer Trail"]
         DATA["src/data/brandData.js<br/>Canonical Brand Copy, Palettes & Batch Specs"]
     end
@@ -336,34 +279,6 @@ flowchart TD
     ANIM --> PIN3D
     ANIM --> PHYSICS
 ```
-
-### 2. User Interaction & Web3 Solana Checkout Sequence
-
-```mermaid
-sequenceDiagram
-    autonumber
-    actor User as Visitor / Backer
-    participant UI as Editorial DOM (index.html)
-    participant Motion as animations.js (GSAP / Lenis)
-    participant State as interactive.js (Pack & Modal Controller)
-    participant Solana as Solana Pay Modal / Wallet
-
-    User->>UI: Loads Page (Zero Preloader Block)
-    Motion->>UI: Splits Display Headings & Plays Upward Mask Reveal (0.95s, power4.out)
-    User->>UI: Moves Pointer Across Hero Headline & Canvas
-    Motion->>UI: Modulates Variable Font --wght (700 ↔ 210) & Cycles Hero Photo Card Every 130px
-    User->>UI: Scrolls Into #ediciones (Dark Theme Section)
-    Motion->>UI: Flips Navbar to data-nav-theme-active="dark" & Pins 3D Perspective Stack
-    User->>UI: Clicks Edition Card ("VOLT YUZU")
-    State->>UI: Opens #edition-modal with Tasting Notes, Specs & Animated Meters
-    User->>UI: Clicks "ADD TO MY PACK →"
-    State->>UI: Closes Modal & Opens #order-drawer Pre-Loaded with Volt Yuzu (6-Pack / €19.50)
-    User->>UI: Clicks "SOLANA PAY" or "Instant Checkout / Sponsor with Solana"
-    State->>Solana: Opens #solana-modal with QR Code, One-Click Copy & solana: URI
-    User->>Solana: Scans QR or Deep-Links into Phantom / Solflare (SOL / USDC)
-```
-
----
 
 ## 🎨 Signature Editorial Palette & Fluid Typography System
 
@@ -390,7 +305,6 @@ sequenceDiagram
 | `data-image-trail` | `.footer-cta` | `animations.js` + `canvas-art.js` | Spawns tilted studio photographs every `85px` of pointer travel with pop-in and cascade-out cleanup. |
 | `data-cursor-marquee-text` | Featured Edition Slides | `animations.js` | Activates floating Acid Chartreuse cursor follower with continuous marquee loop. |
 | `data-nav-theme="dark"` | `#ediciones`, `#contacto` | `animations.js` | Switches fixed header between light and dark themes at `top 48px`. |
-| `data-edition-open` / `data-drawer-open` / `data-solana-open` | Cards, CTAs, Nav Links | `interactive.js` | Opens Edition Detail Modal, Pack Builder Drawer, or Solana Pay Web3 Modal with full keyboard (`Escape`) & ARIA support. |
 
 ---
 
@@ -405,8 +319,8 @@ kineta/
 ├── LICENSE                                       # Proprietary / All Rights Reserved License
 ├── CONTRIBUTING.md                               # Zero-build contribution & 60fps performance guide
 ├── CODE_OF_CONDUCT.md                            # Contributor Covenant v2.1 community standards
-├── SECURITY.md                                   # Security policy & official Solana wallet verification
-├── FUNDING.md                                    # Solana (SOL / USDC) sponsorship tiers & perks
+├── SECURITY.md # Security policy & official verification
+├── FUNDING.md # (SOL / USDC) sponsorship tiers & perks
 ├── .github/
 │   ├── FUNDING.yml                               # GitHub Sponsor button configuration
 │   ├── ISSUE_TEMPLATE/
@@ -432,7 +346,6 @@ kineta/
 │       ├── 12-cookie-preferences-card.png
 │       ├── 13-mobile-responsive-hero.png
 │       ├── 14-mobile-nav-drawer.png
-│       └── 15-solana-pay-web3-modal.png
 └── src/
     ├── assets/
     │   ├── images/                               # 12 high-res editorial studio photographs
@@ -457,7 +370,7 @@ kineta/
     ├── scripts/
     │   ├── main.js                               # Zero-preloader application bootstrapper
     │   ├── animations.js                         # 13-stage GSAP + ScrollTrigger + Lenis motion engine
-    │   ├── interactive.js                        # Modal, Pack Drawer, Solana Pay & Cookie controllers
+ │ ├── interactive.js # Modal, Pack Drawer & Cookie controllers
     │   └── canvas-art.js                         # Lazy image cache preload helper for footer trail
     └── styles/
         ├── tokens.css                            # Palette, typography, motion curves & z-index tokens
@@ -474,7 +387,7 @@ kineta/
 
 > [!IMPORTANT]
 > **Proprietary Source Code — All Rights Reserved:**
-> - **Live 60FPS Flagship Showcase:** Anyone can experience the live locked-60fps production application at **[https://annoris.github.io/kineta/](https://annoris.github.io/kineta/)** and inspect all 16 Retina UI captures, 12 studio photographs, 8 vector stickers, design token tables, and Mermaid system diagrams right here in this public showcase repository.
+> - **Live 60FPS Flagship Showcase:** Anyone can experience the live locked-60fps production application at **[https://annorisfdez.github.io/kineta/](https://annorisfdez.github.io/kineta/)** and inspect all 16 Retina UI captures, 12 studio photographs, 8 vector stickers, design token tables, and Mermaid system diagrams right here in this public showcase repository.
 > - **Proprietary Source Code:** The underlying application source code (`index.html`, `src/scripts/`, `src/data/`, and `src/styles/`) is proprietary software (`All Rights Reserved`). Commercial licensing and private deployment access are available exclusively through a direct written agreement with the author. See [`LICENSE`](./LICENSE) for full terms.
 
 Because **KINETA** uses native ES Modules (`<script type="module">`) and standard CSS custom properties, with authorized source access there is **nothing to install or compile**.
@@ -489,7 +402,7 @@ npm run dev
 npm run preview
 ```
 
-Open **[http://localhost:4173](http://localhost:4173)** in your browser, or explore the official production deployment at **[https://annoris.github.io/kineta/](https://annoris.github.io/kineta/)**.
+Open **[http://localhost:4173](http://localhost:4173)** in your browser, or explore the official production deployment at **[https://annorisfdez.github.io/kineta/](https://annorisfdez.github.io/kineta/)**.
 
 ### 2. Deploy to GitHub Pages, Vercel, or Cloudflare Pages
 
@@ -497,36 +410,6 @@ Open **[http://localhost:4173](http://localhost:4173)** in your browser, or expl
 - **Vercel / Netlify / Cloudflare Pages**: Import the repository with **Framework Preset: `Other (Static)`**, **Build Command: *(leave empty)***, and **Output Directory: `.`**.
 
 ---
-
-## 💎 Support & Web3 Sponsorship (Scan to Pay with Solana — SOL)
-
-<div align="center">
-
-<a href="#">
-</a>
-
-### Official Solana Mainnet Wallet Address (`SOL`)
-
-```text
-
-```
-
-<p>
-  <strong>1-Step Payment:</strong> Scan the QR code above with Phantom, Solflare, Backpack, Coinbase, Binance, or Trust Wallet (or copy the Solana address above) to send <strong>SOL</strong> directly.
-</p>
-
-</div>
-
-![Solana Pay Modal Preview](./docs/images/15-solana-pay-web3-modal.png)
-
-| Payment / Sponsorship Channel | Details & Direct Action Links |
-| :--- | :--- |
-| **Network** | **Solana Mainnet-Beta** (`SOL` & `USDC` SPL Token Supported) |
-| **Official Wallet Address** | `` |
-| **Solana Pay Deep-Link URI** | `#` |
-| **Solscan Block Explorer** | [**Verify Account on Solscan ↗**](#) |
-| **Solana Official Explorer** | [**Verify Account on Solana Explorer ↗**](#) |
-| **In-App Interactive Modal** | Click **`SOLANA PAY`** in the header navbar, footer, or Pack Builder drawer |
 
 ### Sponsorship Tiers & Perks ([`FUNDING.md`](./FUNDING.md))
 
@@ -556,17 +439,15 @@ Want to share **KINETA** or launch your own fork? We prepared a complete set of 
 
 We actively celebrate every creative developer, motion designer, and Web3 builder who forks, benchmarks, or extends **KINETA**!
 
-- 🚀 **[Roadmap & Feature Voting Thread (Issue #1)](https://github.com/annoris/kineta/issues/1)** — Vote on upcoming features, custom WebGL shaders, and Solana Pay receipt perks.
-- 💡 **[Community Showcase & 60fps Benchmarks (Issue #2)](https://github.com/annoris/kineta/issues/2)** — Built a custom flavor drop, agency landing page, or ScrollTrigger remix? Post your live fork URL and screenshot in Issue #2 to be featured on our **Official README Showcase Wall**!
+- 💡 **[Community Showcase & 60fps Benchmarks (Issue #2)](https://github.com/annorisfdez/kineta/issues/2)** — Built a custom flavor drop, agency landing page, or ScrollTrigger remix? Post your live fork URL and screenshot in Issue #2 to be featured on our **Official README Showcase Wall**!
 
 | Featured Builder / Studio | Fork / Live Showcase | Custom Motion / Web3 Highlight |
 | :--- | :--- | :--- |
-| **[@annoris](https://github.com/annoris)** | [**annoris.github.io/kineta ↗**](https://annoris.github.io/kineta) | Official `v1.0.0` Locked-60fps Reference Engine + Native Solana Pay (`SOL` / `USDC`) |
-| **Your Studio / Fork Here!** | [**Submit Your Fork in Issue #2 ↗**](https://github.com/annoris/kineta/issues/2) | Star & fork KINETA, customize a flavor or motion stage, and share your link! |
+| **Your Studio / Fork Here!** | [**Submit Your Fork in Issue #2 ↗**](https://github.com/annorisfdez/kineta/issues/2) | Star & fork KINETA, customize a flavor or motion stage, and share your link! |
 
 <div align="center">
 
-[![GitHub Contributors](https://contrib.rocks/image?repo=annoris/kineta)](https://github.com/annoris/kineta/graphs/contributors)
+[![GitHub Contributors](https://contrib.rocks/image?repo=annoris/kineta)](https://github.com/annorisfdez/kineta/graphs/contributors)
 
 </div>
 
@@ -578,8 +459,6 @@ We actively celebrate every creative developer, motion designer, and Web3 builde
 - **[`SPONSORS.md`](./SPONSORS.md)** — Hall of Patrons and institutional sponsors.
 - **[`CONTRIBUTING.md`](./CONTRIBUTING.md)** — Zero-build engineering principles, 60fps frame-budget rules, and PR workflow.
 - **[`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md)** — Contributor Covenant v2.1 standards.
-- **[`SECURITY.md`](./SECURITY.md)** — Vulnerability reporting & canonical Solana wallet verification.
-- **[`FUNDING.md`](./FUNDING.md)** — Web3 Solana sponsorship instructions.
 
 ---
 
@@ -587,7 +466,7 @@ We actively celebrate every creative developer, motion designer, and Web3 builde
 
 ### ⚡ Ready to Build at Locked 60fps?
 
-[**⭐ Star `annoris/kineta` on GitHub**](https://github.com/annoris/kineta/stargazers) · [**🍴 Fork This Repo**](https://github.com/annoris/kineta/fork) · [**🚀 Open Live Demo**](https://annoris.github.io/kineta)
+[**⭐ Star `annoris/kineta` on GitHub**](https://github.com/annorisfdez/kineta/stargazers) · [**🍴 Fork This Repo**](https://github.com/annorisfdez/kineta/fork) · [**🚀 Open Live Demo**](https://annorisfdez.github.io/kineta)
 
 **Crafted with clean botanical energy, locked 60fps motion, and zero corporate fluff.**
 
@@ -602,22 +481,22 @@ Built by **JAP INTERNATIONAL** — Local-First AI Automation Platforms for Small
 ### 🤖 AI & Local-First Business Automation
 | Project | What It Solves | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`aetheris`**](https://github.com/annoris/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annoris.github.io/aetheris/) |
-| [**`aurelia`**](https://github.com/annoris/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annoris.github.io/aurelia/) |
-| [**`lumenpitch`**](https://github.com/annoris/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annoris.github.io/lumenpitch/) |
-| [**`tabvento`**](https://github.com/annoris/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annoris.github.io/tabvento/) |
-| [**`trading-bauhaus-journal`**](https://github.com/annoris/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annoris.github.io/trading-bauhaus-journal/) |
+| [**`aetheris`**](https://github.com/annorisfdez/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annorisfdez.github.io/aetheris/) |
+| [**`aurelia`**](https://github.com/annorisfdez/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annorisfdez.github.io/aurelia/) |
+| [**`lumenpitch`**](https://github.com/annorisfdez/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annorisfdez.github.io/lumenpitch/) |
+| [**`tabvento`**](https://github.com/annorisfdez/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annorisfdez.github.io/tabvento/) |
+| [**`trading-bauhaus-journal`**](https://github.com/annorisfdez/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annorisfdez.github.io/trading-bauhaus-journal/) |
 
 ### 🎨 Creative Engineering & 60 FPS Web Showcases
 | Project | Experience & Motion Engineering | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`kairo`**](https://github.com/annoris/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annoris.github.io/kairo/) |
-| [**`valence`**](https://github.com/annoris/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/valence/) |
-| [**`luma`**](https://github.com/annoris/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annoris.github.io/luma/) |
-| [**`valtor`**](https://github.com/annoris/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annoris.github.io/valtor/) |
-| [**`solterra`**](https://github.com/annoris/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annoris.github.io/solterra/) |
-| [**`moxie`**](https://github.com/annoris/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annoris.github.io/moxie/) |
-| **`kineta`** *(You are here)* | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/kineta/) |
-| [**`solmora`**](https://github.com/annoris/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annoris.github.io/solmora/) |
+| [**`kairo`**](https://github.com/annorisfdez/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annorisfdez.github.io/kairo/) |
+| [**`valence`**](https://github.com/annorisfdez/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/valence/) |
+| [**`luma`**](https://github.com/annorisfdez/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annorisfdez.github.io/luma/) |
+| [**`valtor`**](https://github.com/annorisfdez/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annorisfdez.github.io/valtor/) |
+| [**`solterra`**](https://github.com/annorisfdez/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annorisfdez.github.io/solterra/) |
+| [**`moxie`**](https://github.com/annorisfdez/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annorisfdez.github.io/moxie/) |
+| **`kineta`** *(You are here)* | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/kineta/) |
+| [**`solmora`**](https://github.com/annorisfdez/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annorisfdez.github.io/solmora/) |
 
-> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annoris**](https://github.com/annoris) — it helps other builders discover the ecosystem!
+> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annorisfdez**](https://github.com/annorisfdez) — it helps other builders discover the ecosystem!
