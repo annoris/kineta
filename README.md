@@ -16,7 +16,6 @@
 [![Live Demo: GitHub Pages](https://img.shields.io/badge/LIVE_DEMO-annoris.github.io%2Fkineta-D8FF00?style=for-the-badge&logo=github&logoColor=111111&labelColor=111111)](https://annoris.github.io/kineta)
 [![GitHub Stars](https://img.shields.io/github/stars/annoris/kineta?style=for-the-badge&logo=github&color=00994D&labelColor=111111)](https://github.com/annoris/kineta/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/annoris/kineta?style=for-the-badge&logo=github&color=FF3B1F&labelColor=111111)](https://github.com/annoris/kineta/fork)
-[![Solana Pay: SOL / USDC](https://img.shields.io/badge/Solana_Pay-3HvUMC...fdzvBdm-9D6BFF?style=for-the-badge&logo=solana&logoColor=D8FF00)](./FUNDING.md)
 [![License: Proprietary / All Rights Reserved](https://img.shields.io/badge/License-Proprietary_%2F_All_Rights_Reserved-111111.svg?style=for-the-badge)](./LICENSE)
 [![Architecture: Zero Build](https://img.shields.io/badge/Zero_Build-Native_ES_Modules-D8FF00?style=for-the-badge&labelColor=111111)](./docs/ARCHITECTURE.md)
 [![Motion: GSAP + Lenis 60fps](https://img.shields.io/badge/Motion-GSAP_3.12_%2B_Lenis-FF3B1F?style=for-the-badge&labelColor=111111)](#4-pinned-3d-perspective-editions-stack-ediciones--dark-theme)
@@ -26,7 +25,6 @@
 [![Share on X](https://img.shields.io/badge/Share_on_X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=Just%20discovered%20KINETA%20%E2%80%94%20an%20insane%20locked-60fps%20editorial%20web%20showcase%20built%20with%20zero%20build-step%20overhead%2C%20variable%20font%20proximity%20physics%2C%20GSAP%20ScrollTrigger%203D%20stacks%20%26%20native%20Solana%20Pay!%20%E2%9A%A1%F0%9F%8D%8B%20https%3A%2F%2Fgithub.com%2Fannoris%2Fkineta)
 [![Discuss on Hacker News](https://img.shields.io/badge/Hacker_News-Show_HN-FF6600?style=flat-square&logo=ycombinator&logoColor=white)](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fannoris%2Fkineta&t=Show%20HN%3A%20Kineta%20%E2%80%93%20Locked-60fps%20GSAP%20%2B%20Lenis%20editorial%20web%20showcase%20with%20zero%20build%20step%20%26%20Solana%20Pay)
 [![Share on Reddit](https://img.shields.io/badge/Reddit-r%2Fwebdev_%26_r%2Fsolana-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fannoris%2Fkineta&title=KINETA%20%E2%80%94%20Locked-60fps%20GSAP%20%2B%20Lenis%20editorial%20web%20showcase%20built%20with%20zero%20build-step%20overhead%20%26%20Solana%20Pay)
-[![Solscan Verified](https://img.shields.io/badge/Solscan-3HvUMC...fdzvBdm-14F195?style=flat-square&logo=solana&logoColor=111111)](#)
 [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-D8FF00?style=flat-square&labelColor=111111)](https://github.com/annoris/kineta/releases/tag/v1.0.0)
 
 <br />
@@ -348,7 +346,7 @@ sequenceDiagram
     participant UI as Editorial DOM (index.html)
     participant Motion as animations.js (GSAP / Lenis)
     participant State as interactive.js (Pack & Modal Controller)
-    participant Solana as Solana Pay Modal / Wallet (3HvUMC...fdzvBdm)
+    participant Solana as Solana Pay Modal / Wallet
 
     User->>UI: Loads Page (Zero Preloader Block)
     Motion->>UI: Splits Display Headings & Plays Upward Mask Reveal (0.95s, power4.out)
@@ -362,7 +360,7 @@ sequenceDiagram
     State->>UI: Closes Modal & Opens #order-drawer Pre-Loaded with Volt Yuzu (6-Pack / €19.50)
     User->>UI: Clicks "SOLANA PAY" or "Instant Checkout / Sponsor with Solana"
     State->>Solana: Opens #solana-modal with QR Code, One-Click Copy & solana: URI
-    User->>Solana: Scans QR or Deep-Links into Phantom / Solflare (SOL / USDC → 3HvUMC...fdzvBdm)
+    User->>Solana: Scans QR or Deep-Links into Phantom / Solflare (SOL / USDC)
 ```
 
 ---
@@ -527,7 +525,7 @@ Open **[http://localhost:4173](http://localhost:4173)** in your browser, or expl
 | **Official Wallet Address** | `` |
 | **Solana Pay Deep-Link URI** | `#` |
 | **Solscan Block Explorer** | [**Verify Account on Solscan ↗**](#) |
-| **Solana Official Explorer** | [**Verify Account on Solana Explorer ↗**](https://explorer.solana.com/address/) |
+| **Solana Official Explorer** | [**Verify Account on Solana Explorer ↗**](#) |
 | **In-App Interactive Modal** | Click **`SOLANA PAY`** in the header navbar, footer, or Pack Builder drawer |
 
 ### Sponsorship Tiers & Perks ([`FUNDING.md`](./FUNDING.md))
@@ -589,7 +587,7 @@ We actively celebrate every creative developer, motion designer, and Web3 builde
 
 ### ⚡ Ready to Build at Locked 60fps?
 
-[**⭐ Star `annoris/kineta` on GitHub**](https://github.com/annoris/kineta/stargazers) · [**🍴 Fork This Repo**](https://github.com/annoris/kineta/fork) · [**🚀 Open Live Demo**](https://annoris.github.io/kineta) · [**💎 Sponsor via Solana (`3HvUMC...fdzvBdm`)**](./FUNDING.md)
+[**⭐ Star `annoris/kineta` on GitHub**](https://github.com/annoris/kineta/stargazers) · [**🍴 Fork This Repo**](https://github.com/annoris/kineta/fork) · [**🚀 Open Live Demo**](https://annoris.github.io/kineta)
 
 **Crafted with clean botanical energy, locked 60fps motion, and zero corporate fluff.**
 

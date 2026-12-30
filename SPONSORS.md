@@ -1,6 +1,5 @@
 # Sponsors & Institutional Patrons (`KINETA`)
 
-[![Sponsor via Solana](https://img.shields.io/badge/Sponsor_via_Solana-3HvUMC...fdzvBdm-14F195?style=for-the-badge&logo=solana&logoColor=black)](#)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary_%2F_All_Rights_Reserved-111111?style=for-the-badge)](./LICENSE)
 
 **KINETA — Craft Botanical Sparkling Energy** is engineered with an uncompromising commitment to zero-bloat Vanilla ES Modules, variable font proximity physics, and locked-60fps GSAP + Lenis scroll choreography.

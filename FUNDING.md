@@ -26,7 +26,7 @@ Scan the official **Receive SOL** QR code below with any Solana wallet app (**Ph
 | **Recipient Address** | `` |
 | **Solana Pay URI** | `#` |
 | **Solscan Explorer** | [View on Solscan ↗](#) |
-| **Solana Explorer** | [View on Solana Explorer ↗](https://explorer.solana.com/address/) |
+| **Solana Explorer** | [View on Solana Explorer ↗](#) |
 
 ---
 
