@@ -11,12 +11,6 @@ import { initAnimations } from './animations.js';
  * Client-side Brand Asset & Sponsorware Source Protection Guardrails
  */
 function initSponsorwareProtection() {
-  console.log(
-    '%c🔒 KINETA — Protected Commercial & Sponsorware Build\n%cTo unlock full editable source code (annoris/kineta-pro-source), contribute via Solana: 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm',
-    'background:#00994D;color:#111111;padding:8px 14px;font-family:sans-serif;font-weight:700;font-size:12px;letter-spacing:0.06em;border-left:4px solid #D8FF00;',
-    'background:#111111;color:#F4F3EE;padding:6px 14px;font-family:monospace;font-size:11px;'
-  );
-
   // Prevent right-click contextmenu on editorial photography, SVGs, and canvases
   document.addEventListener('contextmenu', (e) => {
     if (e.target && e.target.closest('img, svg, canvas, .featured_card, .hero, .footer-cta')) {

@@ -483,75 +483,10 @@ function initEditionModal(openOrderDrawer) {
 }
 
 /* --------------------------------------------------------------------------
-   6. Solana Pay & Open-Source Support Modal ([data-solana-open])
+   6. Optional Modal Hook (disabled in static build)
    -------------------------------------------------------------------------- */
 
-function initSolanaModal() {
-  const modal = document.getElementById('solana-modal');
-  if (!modal) return;
-
-  const copyBtn = modal.querySelector('[data-solana-copy]');
-  const copyLabel = modal.querySelector('[data-solana-copy-label]');
-  const defaultWallet = '3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm';
-
-  const openSolanaModal = () => {
-    modal.hidden = false;
-    requestAnimationFrame(() => modal.classList.add('is-open'));
-    document.body.classList.add('is-overlay-open');
-  };
-
-  const closeSolanaModal = () => {
-    modal.classList.remove('is-open');
-    document.body.classList.remove('is-overlay-open');
-    window.setTimeout(() => {
-      modal.hidden = true;
-    }, 240);
-  };
-
-  document.querySelectorAll('[data-solana-open]').forEach((trigger) => {
-    trigger.addEventListener('click', (e) => {
-      e.preventDefault();
-      openSolanaModal();
-    });
-  });
-
-  modal.querySelectorAll('[data-solana-close]').forEach((el) => {
-    el.addEventListener('click', closeSolanaModal);
-  });
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !modal.hidden) {
-      closeSolanaModal();
-    }
-  });
-
-  copyBtn?.addEventListener('click', async () => {
-    const address = copyBtn.getAttribute('data-solana-copy') || defaultWallet;
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        await navigator.clipboard.writeText(address);
-      } else {
-        const tempInput = document.createElement('textarea');
-        tempInput.value = address;
-        tempInput.setAttribute('readonly', '');
-        tempInput.style.position = 'absolute';
-        tempInput.style.left = '-9999px';
-        document.body.appendChild(tempInput);
-        tempInput.select();
-        document.execCommand('copy');
-        document.body.removeChild(tempInput);
-      }
-      copyBtn.classList.add('is-copied');
-      if (copyLabel) copyLabel.textContent = 'COPIED ✓';
-      window.setTimeout(() => {
-        copyBtn.classList.remove('is-copied');
-        if (copyLabel) copyLabel.textContent = 'COPY ADDRESS';
-      }, 2200);
-    } catch {
-      if (copyLabel) copyLabel.textContent = 'SELECT & COPY';
-    }
-  });
-}
+function initSolanaModal() {}
 
 /* --------------------------------------------------------------------------
    Public Bootstrap Export
