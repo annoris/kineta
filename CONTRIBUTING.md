@@ -79,5 +79,5 @@ Please **do not** introduce heavyweight build dependencies, CSS preprocessors, o
 
 If Kineta accelerates your commercial client work, agency pitch, or creative coding journey, you can directly fund ongoing development via the **Solana Network (SOL / USDC)**:
 
-- **Solana Wallet Address**: `3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`
+- **Solana Wallet Address**: ``
 - **Full Sponsorship Guide**: See [FUNDING.md](./FUNDING.md)

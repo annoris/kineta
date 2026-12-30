@@ -26,7 +26,7 @@
 [![Share on X](https://img.shields.io/badge/Share_on_X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=Just%20discovered%20KINETA%20%E2%80%94%20an%20insane%20locked-60fps%20editorial%20web%20showcase%20built%20with%20zero%20build-step%20overhead%2C%20variable%20font%20proximity%20physics%2C%20GSAP%20ScrollTrigger%203D%20stacks%20%26%20native%20Solana%20Pay!%20%E2%9A%A1%F0%9F%8D%8B%20https%3A%2F%2Fgithub.com%2Fannoris%2Fkineta)
 [![Discuss on Hacker News](https://img.shields.io/badge/Hacker_News-Show_HN-FF6600?style=flat-square&logo=ycombinator&logoColor=white)](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fannoris%2Fkineta&t=Show%20HN%3A%20Kineta%20%E2%80%93%20Locked-60fps%20GSAP%20%2B%20Lenis%20editorial%20web%20showcase%20with%20zero%20build%20step%20%26%20Solana%20Pay)
 [![Share on Reddit](https://img.shields.io/badge/Reddit-r%2Fwebdev_%26_r%2Fsolana-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fannoris%2Fkineta&title=KINETA%20%E2%80%94%20Locked-60fps%20GSAP%20%2B%20Lenis%20editorial%20web%20showcase%20built%20with%20zero%20build-step%20overhead%20%26%20Solana%20Pay)
-[![Solscan Verified](https://img.shields.io/badge/Solscan-3HvUMC...fdzvBdm-14F195?style=flat-square&logo=solana&logoColor=111111)](https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm)
+[![Solscan Verified](https://img.shields.io/badge/Solscan-3HvUMC...fdzvBdm-14F195?style=flat-square&logo=solana&logoColor=111111)](#)
 [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-D8FF00?style=flat-square&labelColor=111111)](https://github.com/annoris/kineta/releases/tag/v1.0.0)
 
 <br />
@@ -54,7 +54,7 @@
 > - ⭐ **[Star this repository](https://github.com/annoris/kineta/stargazers)** to bookmark the 13-stage GSAP + Lenis + Variable Font Proximity showcase and architectural documentation.
 > - 🚀 **[Explore the Live 60fps Showcase](https://annoris.github.io/kineta)** directly in your browser to experience every motion system, 3D stack, and overlay.
 > - 👀 **[Watch Releases & Join the Roadmap Thread](https://github.com/annoris/kineta/issues/1)** to follow upcoming WebGL shaders, custom audio-reactive motion hooks, and Solana Pay receipt features.
-> - 💎 **[Sponsor via Solana (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`)](./FUNDING.md)** to support ongoing 60fps creative engineering R&D!
+> - 💎 **[Sponsor via Solana (``)](./FUNDING.md)** to support ongoing 60fps creative engineering R&D!
 
 ---
 
@@ -78,7 +78,7 @@ Modern creative agency and DTC beverage websites often suffer from two extremes:
    - **No `getBoundingClientRect()` inside `pointermove` or `requestAnimationFrame` loops** — bounding boxes are cached once on `pointerenter`.
    - **Quantized Variable Font Proximity Hover** (`--wght` steps of `30` scoped exclusively to the hovered heading) with zero `will-change` layer explosion.
 3. **Single-Ticker Lenis + GSAP ScrollTrigger Synchronization**: Virtual scroll delta clamping (`[-100, 100]`) driven by a single `gsap.ticker` loop with `lagSmoothing(0)`.
-4. **Native Web3 Commerce & Open-Source Sponsorship via Solana Pay**: Built-in interactive **Solana Pay (`SOL` / `USDC`)** checkout modal with an instant SVG QR code, `solana:` URI deep-linking for Phantom/Solflare/Backpack, and one-click clipboard copy for wallet **`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`**.
+4. **Native Web3 Commerce & Open-Source Sponsorship via Solana Pay**: Built-in interactive **Solana Pay (`SOL` / `USDC`)** checkout modal with an instant SVG QR code, `solana:` URI deep-linking for Phantom/Solflare/Backpack, and one-click clipboard copy for wallet **``**.
 
 ---
 
@@ -241,7 +241,7 @@ Every view, scroll state, interactive physics layer, and overlay of the **KINETA
    - Interactive `+` / `−` flavor steppers for *Volt Yuzu*, *Berry Pulse*, and *Solar Mango* with live progress bar (`6 / 6 cans selected`), form validation, generated reservation receipt (`#KN-XXXXX`), and an integrated **Instant Solana Pay (`SOL` / `USDC`)** checkout trigger.
 3. **Solana Pay & Open-Source Sponsorship Modal (`#solana-modal`)**:
    - Accessible from the top navigation bar (`SOLANA PAY`), the Pack Builder checkout drawer, and the footer.
-   - Displays a crisp high-contrast **SVG QR Code** encoded with `3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`, one-click clipboard copy with visual `COPIED ✓` confirmation, direct `solana:` wallet deep-link button (`OPEN IN SOLANA WALLET`), and a live verification link to **Solscan**.
+   - Displays a crisp high-contrast **SVG QR Code** encoded with ``, one-click clipboard copy with visual `COPIED ✓` confirmation, direct `solana:` wallet deep-link button (`OPEN IN SOLANA WALLET`), and a live verification link to **Solscan**.
 4. **Crisp Brutalist Cookie Consent Card (`#cookie-consent`)**:
    - Zero-blur, `1px solid #111111` card persisted in `localStorage` (`kineta_cookie_consent_v1`) with granular toggles for *Essential*, *Flavor & performance analytics*, and *Limited drop alerts*. Can be re-opened anytime via footer legal links (`[data-open-cookie-settings]`).
 
@@ -504,14 +504,13 @@ Open **[http://localhost:4173](http://localhost:4173)** in your browser, or expl
 
 <div align="center">
 
-<a href="https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm">
-  <img src="./docs/images/solana-pay-qr.png" alt="Official Receive SOL QR Code — 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm" width="320" />
+<a href="#">
 </a>
 
 ### Official Solana Mainnet Wallet Address (`SOL`)
 
 ```text
-3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+
 ```
 
 <p>
@@ -525,10 +524,10 @@ Open **[http://localhost:4173](http://localhost:4173)** in your browser, or expl
 | Payment / Sponsorship Channel | Details & Direct Action Links |
 | :--- | :--- |
 | **Network** | **Solana Mainnet-Beta** (`SOL` & `USDC` SPL Token Supported) |
-| **Official Wallet Address** | `3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm` |
-| **Solana Pay Deep-Link URI** | `solana:3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm?label=Kineta%20Open%20Source&message=Kineta%20Sponsorship` |
-| **Solscan Block Explorer** | [**Verify Account on Solscan ↗**](https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm) |
-| **Solana Official Explorer** | [**Verify Account on Solana Explorer ↗**](https://explorer.solana.com/address/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm) |
+| **Official Wallet Address** | `` |
+| **Solana Pay Deep-Link URI** | `#` |
+| **Solscan Block Explorer** | [**Verify Account on Solscan ↗**](#) |
+| **Solana Official Explorer** | [**Verify Account on Solana Explorer ↗**](https://explorer.solana.com/address/) |
 | **In-App Interactive Modal** | Click **`SOLANA PAY`** in the header navbar, footer, or Pack Builder drawer |
 
 ### Sponsorship Tiers & Perks ([`FUNDING.md`](./FUNDING.md))

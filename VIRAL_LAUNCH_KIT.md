@@ -61,7 +61,7 @@ We measure instantaneous pointer velocity (vx = dx/dt, vy = dy/dt), fling the el
 • Interactive 6-pack / 12-pack state machine drawer
 • Edition detail modal with animated tasting meters
 • Instant Web3 Solana Pay modal with SVG QR code, `solana:` wallet deep-link & 1-click copy:
-Wallet: 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+Wallet: 
 ```
 
 ### Tweet 7 (Call to Action — Attach `docs/images/07-flavors-craft-lineup.png`)
@@ -97,7 +97,7 @@ A few engineering decisions we made to keep the frame budget locked at 60fps on 
 2. Zero Layout Thrashing in Pointer Loops: For the variable font proximity hover (`Roboto Flex` + `Instrument Serif`), character bounding boxes are cached once on `pointerenter`. Inside `requestAnimationFrame`, we compute Euclidean distance from cached coordinates and quantize `--wght` updates in steps of 30 so the browser doesn't re-rasterize glyphs on sub-pixel shifts.
 3. Single-Ticker Lenis + GSAP ScrollTrigger Sync: Virtual scroll deltas are clamped to `[-100, 100]` and driven by a single `gsap.ticker` loop with `lagSmoothing(0)`.
 4. On-Demand rAF Lifecycle: Both the desktop hero photo follower (which cycles studio shots every 130px of pointer travel) and the floating cursor marquee pill cancel their `requestAnimationFrame` loops immediately when `|target - current| <= 0.25px` or on `pointerleave`, consuming 0% CPU when idle.
-5. Native Solana Pay Integration: Includes an interactive 6/12-pack drawer and a zero-dependency Solana Pay (`SOL` / `USDC`) modal with an inline SVG QR code and `solana:` URI deep-linking (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`).
+5. Native Solana Pay Integration: Includes an interactive 6/12-pack drawer and a zero-dependency Solana Pay (`SOL` / `USDC`) modal with an inline SVG QR code and `solana:` URI deep-linking (``).
 
 You can inspect every visual section directly in the README (we captured 15 high-res Retina screenshots + all 12 studio photos and 8 SVG stickers inline) or run it locally with `python3 -m http.server 4173`.
 
@@ -149,8 +149,8 @@ We just open-sourced **KINETA**, a locked-60fps editorial web showcase and DTC p
 
 ### How the Solana Pay Integration Works:
 * **Zero Heavy Wallet-Adapter Bundle**: Instead of forcing a 2MB client bundle on page load, the site uses an instant, zero-dependency **Solana Pay Modal (`#solana-modal`)** wired into the top navbar, footer, and the **"Build Your Pack"** checkout drawer.
-* **Instant SVG QR + `solana:` Deep-Linking**: Scanning with Phantom, Solflare, or Backpack (or clicking **Open in Solana Wallet**) triggers a native `solana:3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm` transaction request.
-* **One-Click Clipboard Verification & Solscan Link**: Includes instant address copy with visual confirmation and direct verification on Solscan (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`).
+* **Instant SVG QR + `solana:` Deep-Linking**: Scanning with Phantom, Solflare, or Backpack (or clicking **Open in Solana Wallet**) triggers a native `#` transaction request.
+* **One-Click Clipboard Verification & Solscan Link**: Includes instant address copy with visual confirmation and direct verification on Solscan (``).
 
 It's 100% MIT licensed and ready to fork for any physical product drop, creative studio, or Web3 storefront!
 ```
@@ -163,7 +163,7 @@ It's 100% MIT licensed and ready to fork for any physical product drop, creative
 - **Tagline**: Zero-build 60fps kinetic typography, 3D GSAP stacks & native Solana Pay.
 - **Topics**: Web Development, Open Source, Design Tools, Web3, Solana, Typography
 - **Maker's First Comment**:
-  > "Hey Product Hunt! 👋 We built **KINETA** for creative developers, design engineers, and studios who love high-contrast editorial typography and tactile 60fps motion, but hate waiting on bloated build pipelines. Clone the repo, run a static server in 1 second, and explore 13 custom motion systems—from variable font proximity hover and pinned 3D card stacks to pointer-velocity spring stickers and native Solana Pay (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`). It's 100% open-source under MIT!"
+  > "Hey Product Hunt! 👋 We built **KINETA** for creative developers, design engineers, and studios who love high-contrast editorial typography and tactile 60fps motion, but hate waiting on bloated build pipelines. Clone the repo, run a static server in 1 second, and explore 13 custom motion systems—from variable font proximity hover and pinned 3D card stacks to pointer-velocity spring stickers and native Solana Pay (``). It's 100% open-source under MIT!"
 - **Recommended Gallery Upload Order**:
   1. `docs/images/01-hero-editorial.png`
   2. `docs/images/02-hero-cursor-trail.png`

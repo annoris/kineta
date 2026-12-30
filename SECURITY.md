@@ -16,11 +16,11 @@ The **KINETA** editorial web showcase is maintained as a zero-build, static ES M
 Because Kineta is a 100% static front-end application with no server-side database, authentication backend, or secret keys stored in the repository:
 - **Zero Server Attack Surface**: Hosted directly via static CDN / GitHub Pages.
 - **Client-Side Storage Scope**: `localStorage` is used strictly for non-sensitive cookie consent preferences (`kineta_cookie_consent_v1`).
-- **Web3 / Solana Payment Safety**: Our Solana support integration (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`) uses non-custodial **Solana Pay** URI links (`solana:...`) and direct address copying. We never request private keys, seed phrases, or blind transaction signatures.
+- **Web3 / Solana Payment Safety**: Our Solana support integration (``) uses non-custodial **Solana Pay** URI links (`#`) and direct address copying. We never request private keys, seed phrases, or blind transaction signatures.
 
 > **IMPORTANT VERIFICATION NOTICE:**
 > Always verify that the official Kineta Solana recipient address matches:
-> `3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`
+> ``
 
 ---
 
