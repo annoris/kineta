@@ -1,473 +1,156 @@
 <div align="center">
+  <img src="./src/assets/svg/logo-kineta.svg" alt="KINETA Logo" width="205" />
 
-<a href="https://annorisfdez.github.io/kineta">
-</a>
+  <h1>KINETA — Craft Botanical Sparkling Energy</h1>
 
-<br />
-<br />
+  <p>
+    <strong>A zero-build, locked-60 FPS editorial beverage showcase powered by native ES Modules, GSAP ScrollTrigger, Lenis smooth scrolling, variable font proximity physics, a pinned 3D editions stack, and momentum-driven stickers.</strong>
+  </p>
 
-<img src="./src/assets/svg/logo-kineta.svg" alt="KINETA Logo" width="210" />
+  <p>
+    <a href="https://annorisfdez.github.io/kineta/">
+      <img src="https://img.shields.io/badge/Live%20Demo-annorisfdez.github.io%2Fkineta-D8FF00?style=for-the-badge&labelColor=111111" alt="Live Demo" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/annorisfdez/kineta">
+      <img src="https://img.shields.io/badge/GitHub-annorisfdez%2Fkineta-00994D?style=for-the-badge&labelColor=111111" alt="GitHub Repository" />
+    </a>
+  </p>
 
-# KINETA — Craft Botanical Sparkling Energy
+  <p>
+    <img src="https://img.shields.io/badge/GSAP-ScrollTrigger%20%2B%203D%20Stack-00994D?style=for-the-badge&logo=greensock&logoColor=FFFFFF" alt="GSAP" />
+    <img src="https://img.shields.io/badge/Lenis-Single%20Ticker%20Scroll-111111?style=for-the-badge&logoColor=D8FF00" alt="Lenis" />
+    <img src="https://img.shields.io/badge/Variable%20Fonts-Roboto%20Flex-9D6BFF?style=for-the-badge&labelColor=111111" alt="Variable Fonts" />
+    <img src="https://img.shields.io/badge/Performance-60%20FPS-FF3B1F?style=for-the-badge&labelColor=111111" alt="60 FPS" />
+  </p>
+</div>
 
-## Live Motion Preview
+---
 
-<p align="center">
+<div align="center">
   <a href="https://annorisfdez.github.io/kineta/">
+    <img src="./docs/images/kineta-demo.gif" alt="KINETA live 60 FPS interactive walkthrough" width="100%" />
   </a>
-</p>
+  <br />
+  <sub><em>Live 60 FPS motion showcase — <a href="https://annorisfdez.github.io/kineta/">open the interactive demo</a>.</em></sub>
+</div>
 
 ---
 
-> [!IMPORTANT]
-> ### ⭐ Why Star KINETA Right Now?
->
-> - ⭐ **[Star this repository](https://github.com/annorisfdez/kineta/stargazers)** to bookmark the 13-stage GSAP + Lenis + Variable Font Proximity showcase and architectural documentation.
-> - 🚀 **[Explore the Live 60fps Showcase](https://annorisfdez.github.io/kineta)** directly in your browser to experience every motion system, 3D stack, and overlay.
+## What It Does
+
+**KINETA** is an editorial craft beverage showcase engineered with **zero build tools** and native ES Modules. It delivers instant first-frame painting (zero blocking preloader), quantized **variable-font proximity physics** across giant headlines, a desktop cursor-following photo stack, an interactive Polaroid makers collage, a **pinned 3D perspective editions stack** (*Night Drop*, *Volt Yuzu*, *Solar Mango*), a tilted flavor lineup wired to a pack-builder drawer, momentum-reactive team portraits and stickers, and an 85px cursor image trail in the footer.
 
 ---
 
-![KINETA Hero Editorial Showcase](./docs/images/01-hero-editorial.png)
+## What Problem It Solves
 
->
-> **Answer: KINETA.** Locked **60fps** from the very first frame, **0ms preloader block**, crisp **`0px` brutalist geometry**, and **Proprietary / All Rights Reserved** architecture.
-
----
-
-## ⚡ Why KINETA Exists (The Viral Hook)
-
-Modern creative agency and DTC beverage websites often suffer from two extremes: either they are sterile corporate templates, or they are bloated WebGL/bundler monoliths that choke mobile GPUs, drop frames on scroll, and require gigabytes of build tooling just to render a landing page.
-
-**KINETA** was engineered as the ultimate reference implementation for **high-craft, zero-build creative engineering**:
-
-1. **Zero Build Step, Instant Native ES Modules (`type="module"`)**: No Webpack, no Vite, no Babel, no TypeScript compilation step. Clone the repo and serve it with any static HTTP server in **< 1 second**.
-2. **Locked 60fps Frame Budget (`Zero Blur, Zero Layout Thrash`)**:
-   - **No `backdrop-filter: blur()`** anywhere in the stylesheet (the #1 silent killer of 60fps scrolling on Retina displays).
-   - **No `getBoundingClientRect()` inside `pointermove` or `requestAnimationFrame` loops** — bounding boxes are cached once on `pointerenter`.
-   - **Quantized Variable Font Proximity Hover** (`--wght` steps of `30` scoped exclusively to the hovered heading) with zero `will-change` layer explosion.
-3. **Single-Ticker Lenis + GSAP ScrollTrigger Synchronization**: Virtual scroll delta clamping (`[-100, 100]`) driven by a single `gsap.ticker` loop with `lagSmoothing(0)`.
-4. **Native Web3 Commerce & Open-Source Sponsorship**: Built-in interactive ** (`SOL` / `USDC`)** checkout modal with an instant SVG QR code, `:` URI deep-linking for Phantom/Solflare/Backpack, and one-click clipboard copy for wallet **``**.
+Creative consumer websites frequently swing between flat corporate templates and heavy WebGL bundles that stutter on mobile GPUs and require complex build pipelines. **KINETA** solves this by enforcing a strict **60 FPS frame budget**—zero expensive `backdrop-filter: blur()`, cached bounding boxes outside pointer loops, and a single synchronized `gsap.ticker` loop.
 
 ---
 
-## 📑 Table of Contents
+## Who It's For
 
-- [⚡ Why KINETA Exists (The Viral Hook)](#-why-kineta-exists-the-viral-hook)
-- [📸 Complete Visual Walkthrough & Live Section Gallery](#-complete-visual-walkthrough--live-section-gallery)
-  - [1. Editorial Hero & Variable Font Proximity Engine (`#hero`)](#1-editorial-hero--variable-font-proximity-engine-hero)
-  - [2. Desktop Hero Cursor-Following Photo Stack (`.cursor-card.is-home`)](#2-desktop-hero-cursor-following-photo-stack-cursor-cardis-home)
-  - [3. The Makers Behind Kineta — Interactive Polaroid Collage (`#intro`)](#3-the-makers-behind-kineta--interactive-polaroid-collage-intro)
-  - [4. Pinned 3D Perspective Editions Stack (`#ediciones` — Dark Theme)](#4-pinned-3d-perspective-editions-stack-ediciones--dark-theme)
-  - [5. Permanent Lineup — "What We Craft" Tilted Trio (`#sabores`)](#5-permanent-lineup--what-we-craft-tilted-trio-sabores)
-  - [6. Asymmetric 4-Column Team Parallax & Momentum Stickers (`#equipo`)](#6-asymmetric-4-column-team-parallax--momentum-stickers-equipo)
-  - [7. Kinetic Footer & 85px Pointer Image Trail (`#contacto`)](#7-kinetic-footer--85px-pointer-image-trail-contacto)
-  - [9. Responsive Mobile Architecture & Full-Screen Drawer (`< 992px`)](#9-responsive-mobile-architecture--full-screen-drawer--992px)
-- [🎨 Complete Studio Photography & SVG Sticker Library](#-complete-studio-photography--svg-sticker-library)
-- [🏛️ System Architecture & Mermaid Diagrams](#️-system-architecture--mermaid-diagrams)
-- [🎨 Signature Editorial Palette & Fluid Typography System](#-signature-editorial-palette--fluid-typography-system)
-- [🚀 Quick Start & Zero-Build Deployment](#-quick-start--zero-build-deployment)
-- [📣 Viral Launch Kit (X, Hacker News, Reddit, Product Hunt)](#-viral-launch-kit-x-hacker-news-reddit-product-hunt)
-- [📈 Star History & Community Showcase](#-star-history--community-showcase)
-- [📜 Governance & Proprietary License](#-governance--proprietary-license)
+- **Direct-to-consumer (DTC) food, beverage, and lifestyle brands** wanting bold editorial art direction that loads fast on both desktop and mobile.
+- **Creative frontend developers and motion designers** studying **3D perspective ScrollTrigger stacks**, **variable font proximity hover**, and **elastic momentum physics**.
+- **Small studios** looking for zero-build, clean static deployment patterns with custom SVG sticker systems.
 
 ---
 
-## 📸 Complete Visual Walkthrough & Live Section Gallery
+## Key Features
 
-Every view, scroll state, interactive physics layer, and overlay of the **KINETA** website is documented below with high-resolution Retina (`2880×1800`) captures stored directly in [`docs/images/`](./docs/images/).
-
----
-
-### 1. Editorial Hero & Variable Font Proximity Engine (`#hero`)
-
-![01 — Editorial Hero Showcase](./docs/images/01-hero-editorial.png)
-
-#### Technical & Functional Breakdown
-- **Instant Page-Ready Paint (`document.documentElement.dataset.pageReady = 'true'`)**: Zero artificial loading screens or blocking preloaders. The hero SplitText lines (`PUTS YOUR DAY / IN MOTION`) immediately execute an upward masked reveal (`yPercent: 110 → 0`, `power4.out`, `stagger: 0.09s`).
-- **Dual-Font Variable Typography Pairing**:
-  - Primary display characters render in condensed **`Roboto Flex`** (`font-variation-settings: 'wght' 700, 'wdth' 75, 'opsz' 30`).
-  - The accent word **`MOTION`** renders in upright editorial serif **`Instrument Serif`** (`.heading-alt`).
-- **Proximity Font-Weight Physics (`[data-font-weight-hover]`)**: Moving the pointer across the giant `12em` headline computes the Euclidean distance (`Math.hypot(dx, dy)`) from the cursor to each character's cached center point within a dynamic radius (`180px–340px`), smoothly modulating `--wght` between `700` and `210` in quantized steps of `30`.
-- **0% JS CPU Stockists Marquee (`.hero_clients`)**: The bottom partner strip (*GREENHOUSE, MONDO, RITMO, SOL ATELIER, NORTH SIDE, MIST, NOMA CAFÉ, BICYCLE CLUB*) clones its collection once at startup (`[data-marquee-duplicate="2"]`) and runs entirely on a GPU-composited CSS `@keyframes marqueeScroll` loop (`translate3d(-50%, 0, 0)`), pausing cleanly on hover.
+- **Variable Font Proximity Engine:** Caches character centers on `pointerenter` and modulates `Roboto Flex` weight (`--wght`) in quantized steps of `30` based on Euclidean distance from the cursor.
+- **Pinned 3D Perspective Editions Stack:** Transitions the fixed navbar seamlessly to dark obsidian (`#111111`) while advancing *Night Drop*, *Volt Yuzu*, and *Solar Mango* through depth slots (`z: 0`, `-120px`, `-240px`) with tilt liftoff.
+- **Cursor-Following Photo Stack:** Cycles smoothly through framed studio photographs every `130px` of desktop pointer travel, shutting down `requestAnimationFrame` automatically when idle.
+- **Interactive Polaroid Collage & Flavor Fan:** Multi-depth counter-parallax Polaroids and tilted permanent-lineup cards wired straight into the **Build Your Pack** drawer.
+- **Velocity-Reactive Stickers & Portraits:** Measures pointer velocity (`vx`, `vy`) to fling die-cut SVG stickers and team cards with an `elastic.out(1, 0.45)` spring rebound.
+- **85px Kinetic Footer Image Trail:** Spawns tilted studio photographs along pointer movement inside the footer CTA with lazy image decoding and automatic DOM cleanup.
+- **Zero-Blur 60 FPS Discipline:** Avoids costly blur compositing and layout thrashing across desktop and touch breakpoints.
 
 ---
 
-### 2. Desktop Hero Cursor-Following Photo Stack (`.cursor-card.is-home`)
+## Tech Stack
 
-![02 — Hero Cursor Photo Trail Active](./docs/images/02-hero-cursor-trail.png)
-
-#### Technical & Functional Breakdown
-- **On-Demand `requestAnimationFrame` Lerp Follower**: On desktop viewports (`min-width: 992px`), the `.cursor-card.is-home` media stack remains hidden until the user moves their pointer inside `.section_hero`.
-- **130px Euclidean Travel Cycling**: As the cursor moves across the hero canvas, `initHeroCursorCard()` accumulates travel distance (`Math.hypot(e.clientX - lastCycleX, e.clientY - lastCycleY)`). Every **`130px`** of pointer travel, the card cycles smoothly through 4 framed studio photographs (*Volt Yuzu*, *Berry Pulse*, *Solar Mango*, and *Night Drop*).
-- **Zero Idle CPU**: The interpolation loop (`lerp(cur, target, 0.14)`) automatically terminates its `requestAnimationFrame` handle as soon as `|target - cur| <= 0.25px` or when the pointer leaves the hero section.
-
----
-
-### 3. The Makers Behind Kineta — Interactive Polaroid Collage (`#intro`)
-
-![03 — Intro Makers Polaroid Collage](./docs/images/03-intro-makers-collage.png)
-
-#### Technical & Functional Breakdown
-- **2-Column Editorial Story Architecture (`.intro_wrapper`)**: Pairs punchy anti-corporate studio copy (*"No bloated corporate lab. We're a small-batch flavor workshop mixing real botanicals, crisp fizz, and clean energy."*) with a multi-layered physical Polaroid collage.
-- **Cached-Rect Multi-Depth Parallax (`[data-interactive-collage-init]`)**:
-  - **Large Polaroid (`.intro-media-l`)**: Rotated `-3deg` at depth factor `14px`, showcasing small-batch botanical tasting in the studio workshop.
-  - **Medium Polaroid (`.intro-media-m`)**: Rotated `+4deg` at depth factor `20px`, featuring the `"NO FLUFF. PURE FLAVOR."` editorial portrait.
-  - **Die-Cut Sticker Badge (`.intro-media-s`)**: Overlapping Acid Chartreuse **`KINETA RUN CLUB`** badge (`sticker-run-club.svg`) shifting at depth factor `24px`.
-  - Inner cards are animated separately from outer wrappers so base CSS rotations (`-3deg`, `+4deg`) never collide with GSAP `x`/`y` parallax transforms.
-- **Spring Editorial Button (`.button-052`)**: Clicking **`MORE ABOUT US`** triggers a `-3deg` spring lift with dual sliding SVG arrows.
+| Layer | Technology |
+| :--- | :--- |
+| **Core Architecture** | Semantic HTML5, modular CSS3 custom properties, native ES Modules |
+| **Motion Engine** | GSAP + ScrollTrigger (pinned 3D stack, spring physics) |
+| **Smooth Scrolling** | Lenis synced to a single `gsap.ticker` loop (`lagSmoothing(0)`) |
+| **Typography** | Variable `Roboto Flex` paired with `Instrument Serif` |
+| **Visual Assets** | 12 studio photographs + 8 custom die-cut SVG stickers & cursors |
+| **Hosting** | GitHub Pages (`gh-pages` branch static deployment) |
 
 ---
 
-### 4. Pinned 3D Perspective Editions Stack (`#ediciones` — Dark Theme)
+## Live Demo
 
-````carousel
-![04 — Pinned 3D Stack Slide 1: Night Drop](./docs/images/04-featured-3d-stack-night-drop.png)
-<!-- slide -->
-![05 — Pinned 3D Stack Slide 2: Volt Yuzu](./docs/images/05-featured-3d-stack-volt-yuzu.png)
-<!-- slide -->
-![06 — Pinned 3D Stack Slide 3: Solar Mango](./docs/images/06-featured-3d-stack-solar-mango.png)
-````
+Explore the live interactive experience here: **[https://annorisfdez.github.io/kineta/](https://annorisfdez.github.io/kineta/)**
 
-| Slide 01: Night Drop (`#D8FF00`) | Slide 02: Volt Yuzu (`#00994D`) | Slide 03: Solar Mango (`#FF3B1F`) |
-| :---: | :---: | :---: |
-| ![Night Drop 3D Stack](./docs/images/04-featured-3d-stack-night-drop.png) | ![Volt Yuzu 3D Stack](./docs/images/05-featured-3d-stack-volt-yuzu.png) | ![Solar Mango 3D Stack](./docs/images/06-featured-3d-stack-solar-mango.png) |
-
-#### Technical & Functional Breakdown
-- **Instant Dark/Light Navbar Inversion (`[data-nav-theme="dark"]`)**: When `#ediciones` crosses the top `48px` viewport threshold, `ScrollTrigger` toggles `data-nav-theme-active="dark"` on `<header class="nav">`, instantly inverting the `currentColor` Kineta script wordmark from Electric Emerald (`#00994D`) to crisp White (`#FFFFFF`) against the Matte Obsidian (`#111111`) canvas.
-- **True 3D Perspective Depth Stack (`perspective: 1400px`, `transform-style: preserve-3d`)**:
-  - Engineered inside `initFeaturedStack()` using `gsap.matchMedia('(min-width: 992px)')` with `pin: true`, `scrub: 0.35`, `end: '+=220%'`, and `anticipatePin: 1`.
-  - **Initial Z-Space Slots**:
-    - **Card 01 (`NIGHT DROP`)**: `(x: 0, y: 0px, z: 0px, zIndex: 3)` — framed in **Acid Chartreuse (`#D8FF00`)**.
-    - **Card 02 (`VOLT YUZU`)**: `(x: 0, y: -40px, z: -120px, zIndex: 2)` — framed in **Electric Emerald (`#00994D`)**.
-    - **Card 03 (`SOLAR MANGO`)**: `(x: 0, y: -80px, z: -240px, zIndex: 1)` — framed in **Coral Vermilion (`#FF3B1F`)**.
-  - As the user scrolls, the active front card lifts upward (`yPercent: -115`), pitches in 3D space (`rotationX: 14deg`, alternating `rotationZ: ±5deg`), and fades out while the remaining cards advance one full 3D depth slot toward `(0, 0, 0)`.
-- **Floating Pointer-Follower Marquee Pill (`.cursor-marquee`)**: Hovering any edition card spawns a high-contrast Acid Chartreuse cursor follower displaying a continuous **`VIEW EDITION →`** marquee ticker. Clicking any card opens the **Edition Detail Modal**.
-- **Continuous Scroll Badge (`.featured_scroll-svg`)**: Bottom-right rotating badge (`scroll-badge.svg` — *"THIS IS HOW WE SCROLL • KINETA •"*) running on an `18s` linear CSS rotation loop.
+**What to try:**
+1. Move your cursor across the **giant hero headline** to watch variable font weights flex in real time while the **cursor photo stack** cycles behind your pointer.
+2. Scroll into the dark **Editions section** to experience the pinned **3D perspective card stack** (*Night Drop*, *Volt Yuzu*, *Solar Mango*) and automatic navbar inversion.
+3. Flick across the **Team portraits and die-cut stickers**, then sweep across the **footer CTA** to trigger the 85px kinetic image trail.
 
 ---
 
-### 5. Permanent Lineup — "What We Craft" Tilted Trio (`#sabores`)
+## How to Install & Run Locally
 
-![07 — What We Craft Flavors Lineup](./docs/images/07-flavors-craft-lineup.png)
-
-#### Technical & Functional Breakdown
-- **Editorial Fan Geometry (`.services-cards_list`)**: On desktop viewports, the three core product cards fan out across the Warm Paper (`#F4F3EE`) canvas:
-  1. **VOLT YUZU (`#00994D` Electric Emerald)** — *"Precision citrus spark"* (`translateY(4em) rotate(-4deg)`).
-  2. **BERRY PULSE (`#9D6BFF` Electric Lavender)** — *"Tart, floral, zero filter"* (`rotate(0deg)`, elevated `z-index: 2`).
-  3. **SOLAR MANGO (`#FF3B1F` Coral Vermilion)** — *"Tropical heat, ice-cold"* (`translateY(3em) rotate(5deg)`).
-- **Interactive Collage & Hover Zoom (`[data-video-on-hover]`)**: Hovering a flavor card activates `data-video-on-hover="active"`, scaling the high-resolution studio can photography (`scale(1.07)`) with an `--ease-out-expo` curve while shifting adjacent cards in counter-parallax.
-- **Direct Pack Preset Wiring (`[data-preset-flavor]`)**: Clicking any of the three flavor cards opens the **Build Your Pack Drawer** pre-loaded with 4 cans of that selected flavor + 1 of each companion flavor.
-
----
-
-### 6. Asymmetric 4-Column Team Parallax & Momentum Stickers (`#equipo`)
-
-| Upper Editorial Grid & `KN` Badge | Lower Editorial Grid & `KINETA` Sticker |
-| :---: | :---: |
-| ![08 — Team Asymmetric Grid Top](./docs/images/08-team-editorial-grid.png) | ![08b — Team Asymmetric Grid Bottom](./docs/images/08b-team-editorial-stickers.png) |
-
-#### Technical & Functional Breakdown
-- **Asymmetric 4-Column Desktop Architecture (`.team_list`)**: Six borderless, full-bleed `4:5` studio portraits are positioned across a 4-column grid (`grid-template-columns: repeat(4, 1fr)`) with intentional negative-space offsets (`translateX`, `translateY`) and an overlapping giant `KINETA-Team` display header.
-- **Scrubbed Multi-Velocity Vertical Parallax (`[data-team-parallax-distance="200"]`)**: `initTeamParallax()` drives each portrait's inner `.team_card` along opposite vertical scroll vectors (`scrub: 0.35`) so the grid breathes organically as the user scrolls.
-- **Pointer-Velocity Inertia & Elastic Spring Physics (`[data-momentum-hover-init]`)**:
-  - Sweeping the cursor across any team portrait or die-cut studio sticker (`sticker-kn.svg`, `sticker-kineta.svg`, `sticker-puro-sabor.svg`) measures instantaneous pointer velocity (`vx = dx / dt`, `vy = dy / dt` in pixels/ms).
-  - When velocity exceeds `0.35 px/ms`, `initMomentumHover()` flings the target along the cursor's trajectory (`x: clamp(vx * 18, -32, 32)`, `y: clamp(vy * 18, -28, 28)`, `rotation: clamp(vx * 5.5, -9, 9)`) over `0.22s`, then rebounds back to rest over `1.15s` using a physical **`elastic.out(1, 0.45)`** spring curve.
-
----
-
-### 7. Kinetic Footer & 85px Pointer Image Trail (`#contacto`)
-
-![09 — Kinetic Footer with Active Cursor Image Trail](./docs/images/09-footer-kinetic-trail.png)
-
-#### Technical & Functional Breakdown
-- **Interactive Photographic Trail Zone (`.footer-cta[data-image-trail]`)**:
-  - Moving the cursor across the `"READY TO SET THINGS IN MOTION?"` call-to-action zone tracks cumulative pointer distance relative to the cached container bounding box.
-  - Every **`85px`** of pointer movement (capped at `MAX_ACTIVE_NODES = 14` concurrent DOM elements), `initFooterImageTrail()` spawns a framed studio photograph (`.created-img`) with a random editorial tilt (`-10deg` to `+10deg`).
-  - Each spawned photo pops into view (`scale: 0.65 → 1`, `back.out(1.7)`, `0.34s`), lingers for `0.45s`, and cascades downward while fading out (`y: 26`, `scale: 0.82`, `opacity: 0`, `0.55s`) before removing itself from the DOM.
-- **Lazy Cache Warming (`initCanvasArt()`)**: The 6 trail photographs are lazily pre-warmed into the browser's decoded image cache on the first `pointerenter` event over `[data-image-trail]`, ensuring zero network lag during rapid mouse sweeps.
-
----
-
-### 9. Responsive Mobile Architecture & Full-Screen Drawer (`< 992px`)
-
-| Mobile Hero Viewport (`390×844` iPhone 14 Pro) | Mobile Full-Screen Navigation Drawer (`#mobile-nav-drawer`) |
-| :---: | :---: |
-| ![13 — Mobile Responsive Hero](./docs/images/13-mobile-responsive-hero.png) | ![14 — Mobile Navigation Drawer](./docs/images/14-mobile-nav-drawer.png) |
-
-#### Technical & Functional Breakdown
-- **Fluid Root Viewport Scaling (`base.css`)**: Scales `body` font-size proportionally across 4 responsive breakpoints (`1920px`, `991px`, `767px`, `479px`) using `clamp()` and `100dvw` so every `em`-based heading, card, and gutter maintains exact editorial proportions on phones, tablets, laptops, and 4K monitors.
-- **Touch-First Ergonomics**: Automatically disables desktop-only floating cursor followers on coarse pointers (`@media (hover: none), (pointer: coarse)`), converts the hero cursor stack into a tactile inline hero card, and provides a full-screen Matte Obsidian mobile navigation drawer (`data-nav-status="open"`).
-
----
-
-## 🎨 Complete Studio Photography & SVG Sticker Library
-
-In addition to the 16 live UI captures in [`docs/images/`](./docs/images/), all **12 high-resolution editorial studio photographs** ([`src/assets/images/`](./src/assets/images/)) and **8 custom vector assets & die-cut stickers** ([`src/assets/svg/`](./src/assets/svg/)) are included directly in the repository and rendered below:
-
-### Product Editions & Story Polaroids (`src/assets/images/`)
-
-| `featured-night-drop.jpg` | `featured-volt-yuzu.jpg` | `featured-solar-mango.jpg` |
-| :---: | :---: | :---: |
-| ![Night Drop Studio Photo](./src/assets/images/featured-night-drop.jpg) | ![Volt Yuzu Studio Photo](./src/assets/images/featured-volt-yuzu.jpg) | ![Solar Mango Studio Photo](./src/assets/images/featured-solar-mango.jpg) |
-| **Night Drop (Drop 01)** — Smoked yerba mate, raw cacao & bitter orange | **Volt Yuzu (Drop 02)** — Cold-pressed Japanese yuzu, ceremonial matcha & sea salt | **Solar Mango (Drop 03)** — Ripe Alphonso mango, Amazonian guayusa & ginger fire |
-
-| `flavor-berry-pulse.jpg` | `intro-polaroid-1.jpg` | `intro-polaroid-2.jpg` |
-| :---: | :---: | :---: |
-| ![Berry Pulse Studio Photo](./src/assets/images/flavor-berry-pulse.jpg) | ![Intro Polaroid 1](./src/assets/images/intro-polaroid-1.jpg) | ![Intro Polaroid 2](./src/assets/images/intro-polaroid-2.jpg) |
-| **Berry Pulse** — Real hibiscus petals, wild blackberry & fresh ginger root | **Workshop Polaroid 01** — Small-batch botanical tasting table | **Workshop Polaroid 02** — *"No Fluff. Pure Flavor."* portrait |
-
-### Editorial Team Portraits (`src/assets/images/team-1.jpg` … `team-6.jpg`)
-
-| Mateo Serrano (`team-1.jpg`) | Lucia Navarro (`team-2.jpg`) | Sofia Mendoza (`team-3.jpg`) |
-| :---: | :---: | :---: |
-| ![Team Portrait 1](./src/assets/images/team-1.jpg) | ![Team Portrait 2](./src/assets/images/team-2.jpg) | ![Team Portrait 3](./src/assets/images/team-3.jpg) |
-| *Head Botanist & Co-Founder* | *Creative Director & Co-Founder* | *Flavor Chemist & R&D Lead* |
-
-| Diego Morales (`team-4.jpg`) | Valeria Rios (`team-5.jpg`) | Bruno Castillo (`team-6.jpg`) |
-| :---: | :---: | :---: |
-| ![Team Portrait 4](./src/assets/images/team-4.jpg) | ![Team Portrait 5](./src/assets/images/team-5.jpg) | ![Team Portrait 6](./src/assets/images/team-6.jpg) |
-| *Production & Limited Drops* | *Community & Kineta Run Club* | *Brand Designer & Visual Culture* |
-
-### Die-Cut SVG Stickers, Wordmark & Custom Cursors (`src/assets/svg/`)
-
-| `logo-kineta.svg` | `sticker-run-club.svg` | `sticker-kineta.svg` | `sticker-kn.svg` |
-| :---: | :---: | :---: | :---: |
-| <img src="./src/assets/svg/logo-kineta.svg" alt="Kineta Script Wordmark" width="160" /> | <img src="./src/assets/svg/sticker-run-club.svg" alt="Kineta Run Club Sticker" width="160" /> | <img src="./src/assets/svg/sticker-kineta.svg" alt="Kineta Studio Sticker" width="160" /> | <img src="./src/assets/svg/sticker-kn.svg" alt="KN Monogram Badge" width="120" /> |
-| Expressive Script Wordmark | `KINETA RUN CLUB` Die-Cut Badge | Layered 3D `KINETA` Studio Sticker | `KN` Monogram Studio Badge |
-
-| `sticker-puro-sabor.svg` | `scroll-badge.svg` | `cursor-default.svg` | `cursor-pointer.svg` |
-| :---: | :---: | :---: | :---: |
-| <img src="./src/assets/svg/sticker-puro-sabor.svg" alt="No Fluff Pure Flavor Sticker" width="160" /> | <img src="./src/assets/svg/scroll-badge.svg" alt="This Is How We Scroll Badge" width="110" /> | <img src="./src/assets/svg/cursor-default.svg" alt="Default Cursor SVG" width="48" /> | <img src="./src/assets/svg/cursor-pointer.svg" alt="Pointer Cursor SVG" width="48" /> |
-| `NO FLUFF. PURE FLAVOR.` Badge | Rotating `THIS IS HOW WE SCROLL` Seal | Custom Matte Obsidian Cursor | Custom Electric Emerald Pointer |
-
----
-
-## 🏛️ System Architecture & Mermaid Diagrams
-
-### 1. Zero-Build Module & Motion Pipeline
-
-```mermaid
-flowchart TD
-    subgraph Browser["Modern Browser Runtime (Zero Build / Native ES Modules)"]
-        HTML["index.html<br/>Semantic DOM + SVG Underlines + Overlays"]
-        CSS["Modular CSS Architecture<br/>tokens.css → base.css → layout.css → components.css → sections.css → animations.css"]
-        MAIN["src/scripts/main.js<br/>Zero-Preloader Bootstrapper (dataset.pageReady = 'true')"]
-    end
-
-    subgraph Controllers["Interactive & Motion Engines"]
-        ANIM["src/scripts/animations.js<br/>13-Stage 60fps GSAP + ScrollTrigger + Lenis Engine"]
- INTER["src/scripts/interactive.js<br/>Modals, Pack Builder State Machine & Cookie Storage"]
-        CANVAS["src/scripts/canvas-art.js<br/>Lazy Image Cache Warmer for 85px Pointer Trail"]
-        DATA["src/data/brandData.js<br/>Canonical Brand Copy, Palettes & Batch Specs"]
-    end
-
-    subgraph GPU["Locked 60fps Compositor Pipeline"]
-        LENIS["Lenis Smooth Scroll<br/>Single GSAP Ticker + VirtualScroll Delta Clamp [-100, 100]"]
-        SPLIT["SplitText + Proximity Font Weight<br/>Cached Char Centers + Quantized --wght Steps (30)"]
-        PIN3D["Pinned 3D Perspective Stack<br/>perspective: 1400px | scrub: 0.35 | Z-Depth Slots"]
-        PHYSICS["Velocity Inertia & Trail Physics<br/>elastic.out(1, 0.45) Spring Return + 85px Trail Spawner"]
-    end
-
-    HTML --> CSS
-    HTML --> MAIN
-    MAIN --> CANVAS
-    MAIN --> INTER
-    MAIN --> ANIM
-    DATA -.-> INTER
-    ANIM --> LENIS
-    ANIM --> SPLIT
-    ANIM --> PIN3D
-    ANIM --> PHYSICS
-```
-
-## 🎨 Signature Editorial Palette & Fluid Typography System
-
-**KINETA** alternates between warm tactile paper and deep matte obsidian surfaces, punctuated by four high-voltage botanical accent tokens defined in `src/styles/tokens.css`:
-
-| CSS Custom Property | Token Role | Color Name | Hex | Preview Swatch |
-| :--- | :--- | :--- | :--- | :---: |
-| `--color-bg-light` | Primary Light Canvas | **Warm Paper** | `#F4F3EE` | ![#F4F3EE](https://img.shields.io/badge/-%23F4F3EE-F4F3EE?style=flat-square) |
-| `--color-bg-dark` | Primary Dark Canvas (`.theme-dark`) | **Matte Obsidian** | `#111111` | ![#111111](https://img.shields.io/badge/-%23111111-111111?style=flat-square) |
-| `--color-accent` | Primary Botanical Accent (*Volt Yuzu*) | **Electric Emerald** | `#00994D` | ![#00994D](https://img.shields.io/badge/-%2300994D-00994D?style=flat-square) |
-| `--color-lime` | Kinetic Highlight (*Night Drop* / Dark CTAs) | **Acid Chartreuse** | `#D8FF00` | ![#D8FF00](https://img.shields.io/badge/-%23D8FF00-D8FF00?style=flat-square) |
-| `--color-lavender` | Secondary Pop Accent (*Berry Pulse*) | **Electric Lavender** | `#9D6BFF` | ![#9D6BFF](https://img.shields.io/badge/-%239D6BFF-9D6BFF?style=flat-square) |
-| `--color-coral` | High-Energy Signal (*Solar Mango*) | **Coral Vermilion** | `#FF3B1F` | ![#FF3B1F](https://img.shields.io/badge/-%23FF3B1F-FF3B1F?style=flat-square) |
-
-### Typography & DOM Hook Contract
-
-| Hook Attribute / Class | Target Elements | Engine Module | Runtime Behavior |
-| :--- | :--- | :--- | :--- |
-| `data-text-reveal` / `data-scroll-reveal` | `.heading-xxl`, `.heading-xl`, `.heading-l` | `animations.js` | Non-destructive line & word splitter preserving `<br>` and `.heading-alt`; triggers masked upward reveal (`yPercent: 110 → 0`). |
-| `data-font-weight-hover` | Hero H1, Team H2, Footer H2 | `animations.js` | Caches character centers on `pointerenter` and modulates variable font weight (`--wght`) based on pointer proximity. |
-| `data-featured-stack` | `#ediciones` & `[data-featured-stack-slide]` | `animations.js` | Pinned 3D perspective card stack with scrubbed depth slots (`z: 0`, `-120px`, `-240px`) and tilt liftoff. |
-| `data-interactive-collage-init` | Intro Polaroids & Flavor Cards | `animations.js` | Cached-rect multi-depth counter-parallax on inner card wrappers. |
-| `data-momentum-hover-init` | Team Portraits & Die-Cut Stickers | `animations.js` | Pointer-velocity measurement (`vx`, `vy`) imparting directional fling and `elastic.out(1, 0.45)` spring rebound. |
-| `data-image-trail` | `.footer-cta` | `animations.js` + `canvas-art.js` | Spawns tilted studio photographs every `85px` of pointer travel with pop-in and cascade-out cleanup. |
-| `data-cursor-marquee-text` | Featured Edition Slides | `animations.js` | Activates floating Acid Chartreuse cursor follower with continuous marquee loop. |
-| `data-nav-theme="dark"` | `#ediciones`, `#contacto` | `animations.js` | Switches fixed header between light and dark themes at `top 48px`. |
-
----
-
-## 📂 Repository Structure
-
-```text
-kineta/
-├── index.html                                    # Semantic HTML5 landing page & 4 interactive overlays
-├── package.json                                  # Project metadata & zero-config dev/preview scripts
-├── README.md                                     # Complete visual documentation & architecture guide
-├── VIRAL_LAUNCH_KIT.md                           # Ready-to-post launch threads for X, HN, Reddit & PH
-├── LICENSE                                       # Proprietary / All Rights Reserved License
-├── CONTRIBUTING.md                               # Zero-build contribution & 60fps performance guide
-├── CODE_OF_CONDUCT.md                            # Contributor Covenant v2.1 community standards
-├── SECURITY.md # Security policy & official verification
-├── FUNDING.md # (SOL / USDC) sponsorship tiers & perks
-├── .github/
-│   ├── FUNDING.yml                               # GitHub Sponsor button configuration
-│   ├── ISSUE_TEMPLATE/
-│   │   ├── bug_report.md                         # Structured bug & 60fps regression report template
-│   │   └── feature_request.md                    # Motion / UI enhancement proposal template
-│   └── pull_request_template.md                  # PR checklist (viewport, 60fps, a11y verification)
-├── docs/
-│   ├── ARCHITECTURE.md                           # Design token & DOM/JS hook specification
-│   └── images/                                   # 16 high-res Retina live website screenshots + social banner
-│       ├── 00-github-social-preview-banner.png
-│       ├── 01-hero-editorial.png
-│       ├── 02-hero-cursor-trail.png
-│       ├── 03-intro-makers-collage.png
-│       ├── 04-featured-3d-stack-night-drop.png
-│       ├── 05-featured-3d-stack-volt-yuzu.png
-│       ├── 06-featured-3d-stack-solar-mango.png
-│       ├── 07-flavors-craft-lineup.png
-│       ├── 08-team-editorial-grid.png
-│       ├── 08b-team-editorial-stickers.png
-│       ├── 09-footer-kinetic-trail.png
-│       ├── 10-edition-detail-modal.png
-│       ├── 11-order-pack-drawer.png
-│       ├── 12-cookie-preferences-card.png
-│       ├── 13-mobile-responsive-hero.png
-│       ├── 14-mobile-nav-drawer.png
-└── src/
-    ├── assets/
-    │   ├── images/                               # 12 high-res editorial studio photographs
-    │   │   ├── featured-night-drop.jpg
-    │   │   ├── featured-solar-mango.jpg
-    │   │   ├── featured-volt-yuzu.jpg
-    │   │   ├── flavor-berry-pulse.jpg
-    │   │   ├── intro-polaroid-1.jpg
-    │   │   ├── intro-polaroid-2.jpg
-    │   │   └── team-1.jpg … team-6.jpg
-    │   └── svg/                                  # 8 custom vector stickers, badges, logo & cursors
-    │       ├── cursor-default.svg
-    │       ├── cursor-pointer.svg
-    │       ├── logo-kineta.svg
-    │       ├── scroll-badge.svg
-    │       ├── sticker-kineta.svg
-    │       ├── sticker-kn.svg
-    │       ├── sticker-puro-sabor.svg
-    │       └── sticker-run-club.svg
-    ├── data/
-    │   └── brandData.js                          # Canonical store for copy, palettes & batch metadata
-    ├── scripts/
-    │   ├── main.js                               # Zero-preloader application bootstrapper
-    │   ├── animations.js                         # 13-stage GSAP + ScrollTrigger + Lenis motion engine
- │ ├── interactive.js # Modal, Pack Drawer & Cookie controllers
-    │   └── canvas-art.js                         # Lazy image cache preload helper for footer trail
-    └── styles/
-        ├── tokens.css                            # Palette, typography, motion curves & z-index tokens
-        ├── base.css                              # Reset, Lenis rules, fluid root scale & type hierarchy
-        ├── layout.css                            # Containers, 12-col grids & spacing utilities
-        ├── components.css                        # Nav, orbital buttons, draw-links & brutalist modals
-        ├── sections.css                          # 1-to-1 section layouts & asymmetric team grid
-        └── animations.css                        # Pure-GPU keyframes & reduced-motion media queries
-```
-
----
-
-## 🚀 Quick Start & Zero-Build Deployment
-
-> [!IMPORTANT]
-> **Proprietary Source Code — All Rights Reserved:**
-> - **Live 60FPS Flagship Showcase:** Anyone can experience the live locked-60fps production application at **[https://annorisfdez.github.io/kineta/](https://annorisfdez.github.io/kineta/)** and inspect all 16 Retina UI captures, 12 studio photographs, 8 vector stickers, design token tables, and Mermaid system diagrams right here in this public showcase repository.
-> - **Proprietary Source Code:** The underlying application source code (`index.html`, `src/scripts/`, `src/data/`, and `src/styles/`) is proprietary software (`All Rights Reserved`). Commercial licensing and private deployment access are available exclusively through a direct written agreement with the author. See [`LICENSE`](./LICENSE) for full terms.
-
-Because **KINETA** uses native ES Modules (`<script type="module">`) and standard CSS custom properties, with authorized source access there is **nothing to install or compile**.
-
-### 1. Run Locally (Authorized Source Access)
+### Option 1 — Run the deployed static showcase locally (quickest)
 
 ```bash
-# Option A: Start with Python 3 built-in HTTP server (port 4173)
-npm run dev
-
-# Option B: Start with zero-config Node static server (port 4173)
-npm run preview
+git clone --branch gh-pages https://github.com/annorisfdez/kineta.git
+cd kineta
+npx serve .
 ```
 
-Open **[http://localhost:4173](http://localhost:4173)** in your browser, or explore the official production deployment at **[https://annorisfdez.github.io/kineta/](https://annorisfdez.github.io/kineta/)**.
+Open the local URL printed in your terminal (typically `http://localhost:3000`).
 
-### 2. Deploy to GitHub Pages, Vercel, or Cloudflare Pages
+### Option 2 — Inspect the public showcase repository
 
-- **GitHub Pages**: Push to `main` → open **Settings → Pages** → select **Deploy from a branch (`main` / `root`)** → Save. Your site goes live in ~60 seconds.
-- **Vercel / Netlify / Cloudflare Pages**: Import the repository with **Framework Preset: `Other (Static)`**, **Build Command: *(leave empty)***, and **Output Directory: `.`**.
+```bash
+git clone https://github.com/annorisfdez/kineta.git
+cd kineta
+```
 
----
-
-### Sponsorship Tiers & Perks ([`FUNDING.md`](./FUNDING.md))
-
-| Tier | Contribution (`SOL` / `USDC`) | Sponsor Perks & Recognition |
-| :--- | :--- | :--- |
-| 🌱 **Botanical Backer** | Any amount (`0.05+ SOL` / `$5+ USDC`) | Fuels open-source 60fps web motion R&D + community shoutout. |
-| ⚡ **Studio Supporter** | `0.35+ SOL` / `$50+ USDC` | Supporter badge in release notes + priority issue & PR triage. |
-| 🏆 **Commercial Partner** | `1.5+ SOL` / `$250+ USDC` | Commercial attribution waiver (see [`LICENSE`](./LICENSE)), featured studio logo in `README.md`, and 1-on-1 architecture review. |
+The `main` branch contains this README, the animated demo GIF, all Retina UI captures (`docs/images/`), studio photography (`src/assets/images/`), and SVG stickers (`src/assets/svg/`).
 
 ---
 
-## 📣 Viral Launch Kit (X, Hacker News, Reddit, Product Hunt)
+## Key Screenshots
 
-Want to share **KINETA** or launch your own fork? We prepared a complete set of copy-paste viral launch threads, technical deep-dive posts, and visual pairing guides in **[`VIRAL_LAUNCH_KIT.md`](./VIRAL_LAUNCH_KIT.md)**.
+### Editorial Hero, Makers Collage & 3D Stack
 
----
+| Editorial Hero & Variable Headline | Makers Interactive Polaroid Collage |
+| :---: | :---: |
+| <img src="./docs/images/01-hero-editorial.png" alt="KINETA Editorial Hero Showcase" width="420" /> | <img src="./docs/images/03-intro-makers-collage.png" alt="KINETA Intro Makers Polaroid Collage" width="420" /> |
 
-## 📈 Star History & Community Showcase
+| Pinned 3D Stack — Night Drop | Permanent Lineup — What We Craft |
+| :---: | :---: |
+| <img src="./docs/images/04-featured-3d-stack-night-drop.png" alt="KINETA Night Drop 3D Perspective Stack" width="420" /> | <img src="./docs/images/07-flavors-craft-lineup.png" alt="KINETA What We Craft Flavors Lineup" width="420" /> |
 
-<div align="center">
+### Team Parallax & Mobile Experience
 
-[![Star History Chart](https://api.star-history.com/svg?repos=annoris/kineta&type=Date)](https://star-history.com/#annoris/kineta&Date)
-
-</div>
-
-### 🌍 Contributor Wall & Community Forks Showcase
-
-We actively celebrate every creative developer, motion designer, and Web3 builder who forks, benchmarks, or extends **KINETA**!
-
-- 💡 **[Community Showcase & 60fps Benchmarks (Issue #2)](https://github.com/annorisfdez/kineta/issues/2)** — Built a custom flavor drop, agency landing page, or ScrollTrigger remix? Post your live fork URL and screenshot in Issue #2 to be featured on our **Official README Showcase Wall**!
-
-| Featured Builder / Studio | Fork / Live Showcase | Custom Motion / Web3 Highlight |
-| :--- | :--- | :--- |
-| **Your Studio / Fork Here!** | [**Submit Your Fork in Issue #2 ↗**](https://github.com/annorisfdez/kineta/issues/2) | Star & fork KINETA, customize a flavor or motion stage, and share your link! |
-
-<div align="center">
-
-[![GitHub Contributors](https://contrib.rocks/image?repo=annoris/kineta)](https://github.com/annorisfdez/kineta/graphs/contributors)
-
-</div>
+| Asymmetric Team Grid & Stickers | Mobile Responsive Hero (`390×844`) |
+| :---: | :---: |
+| <img src="./docs/images/08-team-editorial-grid.png" alt="KINETA Asymmetric Team Parallax Grid" width="420" /> | <img src="./docs/images/13-mobile-responsive-hero.png" alt="KINETA Mobile Responsive Hero" width="240" /> |
 
 ---
 
-## 📜 Governance & Proprietary License
+## What I Learned Building It
 
-- **[`LICENSE`](./LICENSE)** — Released under the **Proprietary / All Rights Reserved License** (commercial licensing available exclusively via direct agreement with the author).
-- **[`SPONSORS.md`](./SPONSORS.md)** — Hall of Patrons and institutional sponsors.
-- **[`CONTRIBUTING.md`](./CONTRIBUTING.md)** — Zero-build engineering principles, 60fps frame-budget rules, and PR workflow.
-- **[`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md)** — Contributor Covenant v2.1 standards.
+- **Eliminating layout thrashing in motion code:** Caching element bounding boxes once on `pointerenter` instead of calling `getBoundingClientRect()` inside `pointermove` kept frame times rock-solid.
+- **Quantizing variable font hover:** Stepping `--wght` by increments of `30` preserved tactile responsiveness while drastically reducing text rasterization overhead.
+- **Idle-stopping animation loops:** Automatically cancelling `requestAnimationFrame` when cursor followers settle keeps laptop fans silent and mobile batteries happy.
+- **Safe transform separation:** Keeping base CSS rotations (`-3deg`, `+4deg`) on outer Polaroid wrappers while applying GSAP `x`/`y` parallax to inner nodes prevented awkward angle snaps.
 
 ---
 
-<div align="center">
+## Project Status & Future Improvements
 
-### ⚡ Ready to Build at Locked 60fps?
+**Current status:** Live, responsive, and deployed on GitHub Pages (`gh-pages`) featuring all interactive motion stages, desktop/mobile layouts, studio photography, and die-cut SVG assets.
 
-[**⭐ Star `annoris/kineta` on GitHub**](https://github.com/annorisfdez/kineta/stargazers) · [**🍴 Fork This Repo**](https://github.com/annorisfdez/kineta/fork) · [**🚀 Open Live Demo**](https://annorisfdez.github.io/kineta)
-
-**Crafted with clean botanical energy, locked 60fps motion, and zero corporate fluff.**
-
-</div>
+**Planned improvements:**
+- Expanded **batch-drop archive view** with tasting profiles and availability filters.
+- Enhanced **touch gestures** for stepping through the 3D editions stack on phones and tablets.
+- Optional **interactive pack-preset sharing** via URL query parameters.
+- Dedicated **`prefers-reduced-motion` toggle** inside the navigation drawer for quick accessibility testing.
